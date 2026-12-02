@@ -1,703 +1,1170 @@
-# Islamic Fiqh: Farz Uloom Course Notes
-### Topics from Sheikh's Lecture — Farz Uloom Course
+# Islamic Fiqh — Farz Uloom Course: Complete Notes
+## Sheikh's Lecture — Full Comprehensive Edition
 
 ---
 
-> **بسم الله الرحمن الرحيم**  
+> **بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ**
 > *In the name of Allah, the Most Gracious, the Most Merciful*
+>
+> **اَلْحَمْدُ لِلّٰہِ رَبِّ الْعَالَمِیْن، وَالصَّلٰوةُ وَالسَّلَامُ عَلٰی سَیِّدِ الْاَنْبِیَاءِ وَالْمُرْسَلِیْن**
 
 ---
 
-## 📋 Course Overview
+## Introduction & Course Overview
 
-This session of the **Farz Uloom Course** covers three major topics of Islamic Fiqh (jurisprudence):
+This is a session of the **Farz Uloom Course** — a structured program designed to teach essential Islamic jurisprudence (*fiqh*) to Muslims. The Sheikh opens each session with Durood upon the Prophet ﷺ and encourages students to maintain a diary and pen to note down these lessons, as these teaching opportunities come rarely.
 
-| # | Topic | Arabic Term |
-|---|-------|-------------|
-| 1 | Women Forbidden in Marriage | مُحَرَّمَاتِ النِّكَاح (Muharramaat an-Nikah) |
-| 2 | Prohibition due to Fosterage/Milk | حُرْمَتِ رَضَاعَت (Hurmat-e-Raza'at) |
-| 3 | Rulings of the Marital Gift | مَسَائِلِ مَهْر (Masa'il-e-Mahr) |
+> *"These gatherings are few and precious — keep a diary and preserve what you learn, for the knowledge of Deen is a trust."*
 
-> *Note from Sheikh: Please keep a diary and pen to note these matters, as such sessions are rare and valuable.*
+---
+
+### Three Topics Covered in This Session
+
+| # | Topic (Urdu) | Arabic Term | Meaning |
+|---|---|---|---|
+| 1 | مُحَرَّمَاتِ نِکَاح | Muharramāt al-Nikāḥ | Women Forbidden in Marriage |
+| 2 | حُرْمَتِ رَضَاعَت | Ḥurmat al-Raḍā'at | Prohibitions Due to Milk/Fosterage |
+| 3 | مَسَائِلِ مَهْر | Masā'il al-Mahr | Rulings of the Marital Gift (Dowry) |
+
+*(A fourth portion — Madani Qa'idah/Quranic pronunciation — is also covered toward the end of this session and is treated as Topic 4 in these notes.)*
 
 ---
 
 ---
 
-# TOPIC 1: مُحَرَّمَاتِ النِّكَاح
-## Women Forbidden in Marriage for a Muslim Man
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TOPIC 1 — مُحَرَّمَاتِ نِکَاح
+# Women Forbidden in Marriage for a Muslim Man
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ---
 
-### 📖 Quranic Foundation
+## 1.1 — What Are Muharramāt?
 
-Allah (عزوجل) has explicitly named and described in **Surah An-Nisa** those women whom a Muslim man cannot marry. Two key verses form the basis:
-
-#### Verse 1 — Surah Nisa, Ayah 22:
-> **وَلَا تَنكِحُوا مَا نَكَحَ آبَاؤُكُم مِّنَ النِّسَاء**  
-> *"And do not marry those women whom your fathers married."*  
-> *(Kanzul Iman translation)*
-
-**Context:** In the era of ignorance (*Zaman-e-Jahiliyya*), it was common for a son to marry his stepmother (his father's other wife) after his father's death. Islam categorically prohibited this, calling it:  
-> **إِنَّهُ كَانَ فَاحِشَةً وَمَقْتًا وَسَاءَ سَبِيلًا**  
-> *"Indeed, it was immorality, hateful, and an evil way."*
+The word **Muharramāt** (مُحَرَّمَات) is the plural of *Muharramah* — meaning women who are **forbidden/prohibited**. In Islamic law, certain women are absolutely forbidden for a Muslim man to marry. This prohibition is not arbitrary; each has a deep wisdom (*hikmah*) rooted in the preservation of family structure, honour, and social harmony.
 
 ---
 
-#### Verse 2 — Surah Nisa, Ayah 23 (The Master Verse):
-> **حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ وَبَنَاتُكُمْ وَأَخَوَاتُكُمْ وَعَمَّاتُكُمْ وَخَالَاتُكُمْ وَبَنَاتُ الْأَخِ وَبَنَاتُ الْأُخْتِ**  
-> *"Forbidden to you are your mothers, your daughters, your sisters, your paternal aunts, your maternal aunts, the daughters of your brother, and the daughters of your sister..."*
+## 1.2 — Quranic Foundation
 
-The same verse continues:
-> **وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُم مِّنَ الرَّضَاعَةِ**  
-> *"...and your foster mothers who nursed you, and your sisters through nursing..."*
-
-> **وَأُمَّهَاتُ نِسَائِكُمْ وَرَبَائِبُكُمُ اللَّاتِي فِي حُجُورِكُم**  
-> *"...and the mothers of your wives, and your stepdaughters who are in your guardianship..."*
-
-> **وَلَا تَنكِحُوا ذَوَاتِ الْأَرْحَامِ مِنَ أَصْلَابِكُمْ**  
-> *"...and the wives of your sons who are from your own loins (biological sons)..."*
-
-> **وَأَن تَجْمَعُوا بَيْنَ الْأُخْتَيْنِ**  
-> *"...and that you marry two sisters simultaneously."*
+Allah ﷻ Himself identified these women by name and by category in **Surah An-Nisā'** (Chapter 4 of the Quran). This is one of the clearest areas of Islamic law because it comes directly from explicit Quranic text (*nass*).
 
 ---
 
-### 📊 The 19 Categories of Forbidden Women (Numbered)
+### Āyah 22 — Surah An-Nisā'
 
-The Sheikh enumerated all 19 categories in order:
+> **وَلَا تَنْكِحُوا مَا نَكَحَ آبَاؤُكُمْ مِّنَ النِّسَاءِ إِلَّا مَا قَدْ سَلَفَ إِنَّهُ كَانَ فَاحِشَةً وَمَقْتًا وَسَاءَ سَبِيلًا**
+>
+> *"And do not marry those women whom your fathers married — except what has already passed. Indeed, it was an immorality, hateful [to Allah], and was evil as a way."*
+> *(Kanzul Imān translation)*
 
----
+**Historical Context:**
+In the pre-Islamic *Jāhiliyyah* (Age of Ignorance), it was a common practice that after a father's death, his son would marry the father's widow — specifically the step-mother (the father's other wife who was not the son's own mother). Islam categorically and permanently abolished this, calling it:
+- **Fāḥishah (فَاحِشَة)** — gross immorality
+- **Maqt (مَقْت)** — something that provokes the wrath of Allah
+- **Sā'a Sabīlā (سَاءَ سَبِيلًا)** — an evil path/way
 
-#### **1️⃣ Father's Wife / Stepmother (بیوی باپ)**
-
-- Includes: Stepmother, step-grandmother, step-maternal grandmother
-- These women are like a mother in status (*ba-manzila-e-maa*)
-- Applies whether the father **married** (nikah contracted) or only had **physical relations** with the woman (even if unlawful)
-- **Wisdom (Hikmah):** If a son marries his stepmother after his father divorces her, it creates deep enmity between father and son, destroying *Sila Rahmi* (kinship ties). Islam protects the father-son relationship.
-
----
-
-#### **2️⃣ One's Own Mother (ماں)**
-
-- Includes: Biological mother, grandmothers (paternal and maternal), and all female ascendants
-- **Applies to:** Great-grandmothers on both sides as well
+The phrase *"except what has already passed"* refers to what occurred in Jāhiliyyah before Islam — those past acts are forgiven, but from the revelation onward, it is completely prohibited.
 
 ---
 
-#### **3️⃣ Daughter (بیٹی)**
+### Āyah 23 — Surah An-Nisā' (The Master Verse of Prohibition)
 
-- Includes: Granddaughters (from son's side — **پوتی**) and granddaughters (from daughter's side — **نواسی**)
-- Also includes: **بنتُ الزنا** — a daughter born from one's own unlawful relations (zina), she too cannot be married
+> **حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ وَبَنَاتُكُمْ وَأَخَوَاتُكُمْ وَعَمَّاتُكُمْ وَخَالَاتُكُمْ وَبَنَاتُ الْأَخِ وَبَنَاتُ الْأُخْتِ وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُم مِّنَ الرَّضَاعَةِ وَأُمَّهَاتُ نِسَائِكُمْ وَرَبَائِبُكُمُ اللَّاتِي فِي حُجُورِكُم مِّن نِّسَائِكُمُ اللَّاتِي دَخَلْتُم بِهِنَّ فَإِن لَّمْ تَكُونُوا دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَائِلُ أَبْنَائِكُمُ الَّذِينَ مِنْ أَصْلَابِكُمْ وَأَن تَجْمَعُوا بَيْنَ الْأُخْتَيْنِ إِلَّا مَا قَدْ سَلَفَ إِنَّ اللَّهَ كَانَ غَفُورًا رَّحِيمًا**
+>
+> *"Forbidden to you are your mothers, your daughters, your sisters, your paternal aunts, your maternal aunts, the daughters of your brother, the daughters of your sister, your foster mothers who nursed you, your sisters through nursing, the mothers of your wives, your stepdaughters who are in your custody born of your wives with whom you have consummated the marriage — but if you have not consummated it, there is no blame upon you — and the wives of your sons who are from your own loins. And [forbidden is] that you take [in marriage] two sisters simultaneously, except for what has already occurred. Indeed, Allah is ever Forgiving and Merciful."*
+
+Then, at the opening of the fifth Juz (Pārah), the following verse continues:
+
+> **وَالْمُحْصَنَاتُ مِنَ النِّسَاءِ**
+> *"And [also prohibited are] married women..."*
+
+And elsewhere:
+> **وَلَا تَنكِحُوا الْمُشْرِكَاتِ حَتَّى يُؤْمِنَّ**
+> *"And do not marry polytheist women until they believe."*
 
 ---
 
-#### **4️⃣ Sister (بہن)**
+## 1.3 — The 19 Categories of Forbidden Women (Complete, Numbered)
 
-Sisters are of **three types** (all equally forbidden):
+The Sheikh enumerates all categories clearly so they can be memorized and recalled. These are presented in the order discussed in the lecture.
 
-| Type | Arabic Term | Description |
-|------|-------------|-------------|
-| Full Sister | **حَقِيقِي / سَگِّی** | Same father AND same mother |
-| Paternal Half-Sister | **عَلَّاتِي (أَلَاتِي)** | Same father, different mothers |
-| Maternal Half-Sister | **أُخْيَافِي** | Same mother, different fathers |
+---
+
+### ① Father's Wife / Step-Mother (بیوی باپ / سوتیلی ماں)
+
+**Definition:** Any woman whom the father, grandfather, or maternal grandfather has taken in nikāḥ — other than one's own biological mother.
+
+**Who is included:**
+- Step-mother (father's other wife)
+- Step-grandmother on the father's side
+- Step-grandmother on the mother's side
+- In fact, any woman any male ancestor (father, grandfather, great-grandfather etc.) has married
+
+**Important clarification:** The prohibition does not apply only when there was formal nikāḥ (marriage contract). It also applies if the father or grandfather had *ḥambistārī* (physical relations) with a woman — even if that act was **unlawful (zinā)**, that woman still becomes forbidden to the son. This is the strictness of Sharī'ah: even the fruit of a sinful act creates this prohibition.
+
+**Wisdom (Hikmah) explained by the Sheikh:**
+A man who divorces his wife often regrets it afterwards. He runs from one Dārul-Iftā (Islamic legal council) to another trying to find a lawful way to reconcile. Sometimes ruju' (reconciliation) is possible; sometimes a fresh nikāḥ is possible; in some cases Ḥalālah is required. The point is — after divorce, a man often desperately wants his wife back. Now imagine: the father divorced his wife (the son's step-mother), and the son goes and marries her. This act will plant deep **hatred and enmity** in the father's heart toward his own son. This destroys *Ṣilah Raḥmī* (maintaining family ties) — which is **obligatory** between father and son in Islam. Therefore, to protect this sacred bond, Islam prohibited such a marriage entirely.
+
+---
+
+### ② One's Own Mother (ماں)
+
+**Definition:** The biological mother from whom a person was born.
+
+**Who is included:**
+- Biological mother
+- Paternal grandmother (دادی)
+- Maternal grandmother (نانی)
+- Great-grandmothers on all sides
+- In essence: all female ascendants through the bloodline
+
+**Additional wisdom:** If marriage with one's mother were permissible, the son in the role of husband would become the *ḥākim* (authority) over her — but Islam commands us not even to say "uff" to our parents (*Surah Al-Isrā: 23*). The sacredness and elevated status of the mother requires that she always be in a position of honour above the son, never subject to him as a husband. Marriage would invert this sacred hierarchy.
+
+---
+
+### ③ Daughter (بیٹی)
+
+**Definition:** One's biological daughter.
+
+**Who is included:**
+- Biological daughter
+- Son's daughter (پوتی — granddaughter from son's side)
+- Daughter's daughter (نواسی — granddaughter from daughter's side)
+- Great-granddaughters (پر پوتی, پر نواسی) and all female descendants
+
+**Special case — daughter born of zinā (بنتِ زنا):**
+A daughter born as a result of one's own unlawful physical relations is also included in the prohibition — she cannot be married by that man. This is a principle of Sharī'ah: even though she is illegitimate by Islamic law, the biological reality still creates this prohibition.
+
+---
+
+### ④ Sister (بہن)
+
+**Definition:** Any woman who shares with you either both parents, only the father, or only the mother.
+
+Sisters are of **three types** in Islamic legal terminology:
+
+| Type | Urdu/Arabic Term | Definition | Example |
+|------|------------------|------------|---------|
+| **Full Sister** | حقیقی بہن / سگی بہن | Same father AND same mother | Most obvious case |
+| **Paternal Half-Sister** | عَلَّاتی بہن / باپ شریک بہن | Same father, different mothers | Father has two wives; each has a child |
+| **Maternal Half-Sister** | أَخْیَافی بہن / ماں شریک بہن | Same mother, different fathers | Mother marries twice after widowhood/divorce |
 
 **Explanation of Terms:**
-- **Haqiqi (Sagi) Sister:** Both parents are shared
-- **Alla Sister:** Father is shared; this happens when a father has two wives and each has a child — those children are "father-partners" (*baap shareek*)
-- **Akhyafi Sister:** Mother is shared; this happens when a widowed mother remarries and has children by both husbands — those children are "mother-partners" (*maa shareek*)
+- **Allāti (عَلَّاتِي):** Derived from the Arabic — the word relates to a stepmother's milk. Used for siblings who share only the father.
+- **Akhyāfi (أَخْیَافِي):** Related to the Arabic word for a different father. Used for siblings who share only the mother.
 
-> *In common speech, "sauteli bahan" refers to those with different fathers (maa-shareek or bina-shareek). All three types are forbidden.*
+**How Akhyāfi (maternal half-siblings) arise:**
+A woman marries a man → has a son → her husband dies → she observes 'iddah → she remarries another man → has a daughter. The son and the daughter share the same mother but have different fathers — they are *māñ shareek* (mother-partners) = Akhyāfi siblings.
 
----
+**Common usage note:** In everyday Urdu/Hindi, "sauteli bahan" (step-sister) is typically used for the Akhyāfi category (different fathers). All three types are equally forbidden in Islamic law.
 
-#### **5️⃣ Paternal Aunt / فُوپِّی (عَمَّة)**
-
-Three types — Haqiqi, Alla, and Akhyafi — all equally forbidden:
-- **Haqiqi Phupi:** Father and Phupi share the same both parents
-- **Baap-Shareek Phupi:** Grandfather had two wives; your father from one, Phupi from another
-- **Maa-Shareek Phupi:** Grandmother had two nikah; father from first, Phupi from second
+**Marriage with all three types is absolutely prohibited.**
 
 ---
 
-#### **6️⃣ Maternal Aunt / خالہ (خَالَة)**
+### ⑤ Paternal Aunt — Phupi/Fuppi (پھوپھی / عَمَّة)
 
-Similarly three types — Haqiqi, Alla, and Akhyafi — all forbidden.
+**Definition:** Your father's sister — in any of the three forms:
 
----
+| Type | Meaning |
+|------|---------|
+| **Haqiqi Phupi** | Your father and Phupi share both parents |
+| **Baap-Shareek (Allāti) Phupi** | Your Dada (grandfather) had two wives; your father from one, Phupi from another — same father, different mothers |
+| **Māñ-Shareek (Akhyāfi) Phupi** | Your Dadi (grandmother) married twice; your father from first marriage, Phupi from second — same mother, different fathers |
 
-#### **7️⃣ Brother's Daughter / Niece (بھتیجی — بِنْتُ الْأَخ)**
-
-All three types (haqiqi, alla, akhyafi nieces) are forbidden.
-
----
-
-#### **8️⃣ Sister's Daughter / Niece (بھانجی — بِنْتُ الْأُخْت)**
-
-All three types are forbidden.
+All three types of paternal aunts are equally forbidden.
 
 ---
 
-> **Why are these 7 blood relations (1-8) forbidden?**  
-> Because Islam mandates *Sila Rahmi* (maintaining kinship ties) with these relatives. If marriage were permitted, divorce would eventually occur, severing these essential bonds. The prohibition protects the sanctity of family relationships.
+### ⑥ Maternal Aunt — Khāla (خالہ / خَالَة)
+
+**Definition:** Your mother's sister — in any of the three forms:
+
+| Type | Meaning |
+|------|---------|
+| **Haqiqi Khāla** | Your mother and Khāla share both parents |
+| **Baap-Shareek (Allāti) Khāla** | Same father, different mothers |
+| **Māñ-Shareek (Akhyāfi) Khāla** | Same mother, different fathers |
+
+All three types of maternal aunts are equally forbidden.
 
 ---
 
-#### **9️⃣ Foster Mother / رَضَاعِی ماں**
+### ⑦ Brother's Daughter — Niece (بھتیجی / بِنْتُ الْأَخ)
 
-The woman who nursed you during infancy becomes your foster mother (*Raza'i Maa*). Full details in Topic 2.
+**Definition:** The daughter of your brother — in any of the three forms:
 
----
+- Daughter of a full (haqiqi) brother
+- Daughter of a paternal half-brother (allāti)
+- Daughter of a maternal half-brother (akhyāfi)
 
-#### **1️⃣0️⃣ Foster Sister / رَضَاعِی بَہَن**
-
-A girl who was nursed by the same woman as you becomes your foster sister. Full details in Topic 2.
-
----
-
-#### **1️⃣1️⃣ Wife's Mother / Mother-in-Law / سَاس**
-
-Becomes permanently forbidden as soon as the nikah is contracted — even before consummation.
+All three types of nieces from the brother's side are equally forbidden.
 
 ---
 
-#### **1️⃣2️⃣ Stepdaughter / رَبِیبَہ**
+### ⑧ Sister's Daughter — Niece (بھانجی / بِنْتُ الْأُخْت)
 
-The daughter of one's wife (from a previous marriage) — **condition:** only forbidden if consummation occurred with the mother. If the marriage was contracted but not consummated, and then divorce was given, the stepdaughter is permissible.
+**Definition:** The daughter of your sister — in any of the three forms:
 
-> *Quranic rule:* **فَإِن لَّمْ تَكُونُوا دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ**  
-> *"But if you have not consummated (the marriage) with them, there is no blame on you."*
+- Daughter of a full (haqiqi) sister
+- Daughter of a paternal half-sister (allāti)
+- Daughter of a maternal half-sister (akhyāfi)
 
----
-
-#### **1️⃣3️⃣ Son's Wife / Daughter-in-Law / بَہُو**
-
-A biological son's wife is permanently forbidden to the father-in-law. This refers only to the **biological/natural son** (*nasbi*), not the adopted son.
+All three types of nieces from the sister's side are equally forbidden.
 
 ---
 
-#### **1️⃣4️⃣ Two Sisters Simultaneously / دو بَہَنوں کو ایک ساتھ**
-
-A man cannot have two sisters as wives at the same time. This applies to all three types of sisters (haqiqi, alla, akhyafi).
-
-**Extended Rule:** Any two women who, if one were imagined as a male, would result in a mahram relationship between them — such two women cannot be in a man's nikah simultaneously.
-
-**Examples of this rule:**
-| Pair | Why Forbidden Together |
-|------|------------------------|
-| Phupi + Bhatiji (Niece) | Phupi imagined as male = Chacha; Chacha-Bhatiji cannot marry |
-| Khala + Bhanji (Niece) | Khala imagined as male = Mamu; Mamu-Bhanji cannot marry |
-| Two Sisters | Obvious |
+> ### 📌 Why Are These 7 Blood Relations (Nos. 2–8) Forbidden? — The Common Wisdom
+>
+> Islam places an absolute obligation of **Ṣilah Raḥmī** — maintaining and strengthening kinship ties — with these seven categories of women. These bonds are sacred and must never be severed.
+>
+> Marriage creates the possibility of divorce. Divorce severs the bond between husband and wife. If marriage with one's mother, sister, daughter, aunt, or niece were permitted, then at some point in life, divorce might also occur — and that divorce would sever the sacred kinship bond. Therefore, to permanently protect and honour these essential family relationships, Islam has categorically forbidden marriage with them forever.
+>
+> *Additionally:* If a man were the husband of his own mother, Islamic law makes the husband a person of authority (*ḥākim*) over the wife — but the mother must always be honoured above the son. Such a reversal of the natural order would be a profound corruption of family structure.
 
 ---
 
-#### **1️⃣5️⃣ Another Man's Wife / مَنکُوحَہ غَیر**
+### ⑨ Foster Mother — Raza'ī Māñ (رَضَاعِی ماں)
 
-A married woman (whose husband is alive and has not given talaq) is absolutely forbidden. This includes:
-- A woman currently in nikah with another man
-- A woman in her *Iddat* period after divorce (*Iddat-e-Talaq*)
-- A woman in her *Iddat* period after her husband's death (*Iddat-e-Wafaat*)
+**Definition:** A woman who nursed you during infancy (within the first 2.5 lunar years of your life) — she becomes your foster mother.
 
----
-
-#### **1️⃣6️⃣ Mushrik / Polytheist Woman**
-
-> **وَلَا تَنكِحُوا الْمُشْرِكَاتِ حَتَّى يُؤْمِنَّ**  
-> *"Do not marry polytheist women until they believe."*
-
-Forbidden: Any woman who worships idols, stars, the sun, man-made objects, trees, or any creation other than Allah.
-
-**Exception — Ahl al-Kitab (People of the Book):**
-- **Permissible (with caution):** Christian and Jewish women who truly follow their revealed religion (believe in their prophets, believe in Allah and the Day of Judgment)
-- **Rationale:** There is hope of guiding them to Islam since they already believe in Allah and prophets
-- **However, strongly discouraged** because: her differing religion can negatively affect the husband's faith; in the current era, many who call themselves Christians/Jews have abandoned belief in God, resurrection, and heaven — such people are effectively *murtad* (apostates) from their own faith, and are therefore not permissible either
+This is based on the same Āyah 23 of Surah An-Nisā'. Full details are covered under **Topic 2: Hurmat-e-Raza'at**.
 
 ---
 
-#### **1️⃣7️⃣ & 1️⃣8️⃣ Slave Relationships (Historical — No Longer Applicable)**
+### ⑩ Foster Sister — Raza'ī Bahan (رَضَاعِی بَہَن)
 
-These categories existed in the era of slavery and are no longer applicable today:
-- **17:** A man cannot marry his own female slave (*Kaniz/Bandi*)
-- **18:** A male slave cannot marry his female owner
-- A man who has a free wife in his nikah cannot additionally marry a slave woman
+**Definition:** A girl who was nursed by the same woman as you during the qualifying period — she is your foster sister, and marriage with her is forbidden.
 
----
-
-#### **1️⃣9️⃣ A Fifth Wife (When Four Are Already Married)**
-
-Islam permits a man to have up to **four wives simultaneously**, subject to strict conditions of **justice and equal treatment** (*adaalat* and *adaaygi-e-huquq*). A fifth wife is therefore forbidden as long as four wives are in the nikah.
-
-A fifth wife only becomes permissible after:
-- One of the four passes away (*intiqal*), **OR**
-- One is given talaq AND her *iddat* period is completed
+Also from Āyah 23. Full details under **Topic 2**.
 
 ---
 
-### 📌 Summary Table of All 19 Categories
+### ⑪ Mother-in-Law / Wife's Mother — Sās (سَاس / أُمُّ الزَّوْجَة)
 
-| # | Category | Relationship Type |
-|---|----------|-------------------|
-| 1 | Stepmother / Father's wife | By marriage |
-| 2 | Mother, grandmothers | Blood (Nasab) |
-| 3 | Daughter, granddaughters | Blood (Nasab) |
-| 4 | Sister (all 3 types) | Blood (Nasab) |
-| 5 | Paternal Aunt / Phupi (all 3 types) | Blood (Nasab) |
-| 6 | Maternal Aunt / Khala (all 3 types) | Blood (Nasab) |
-| 7 | Brother's daughter / Bhatiji (all 3 types) | Blood (Nasab) |
-| 8 | Sister's daughter / Bhanji (all 3 types) | Blood (Nasab) |
-| 9 | Foster Mother | By nursing (Raza'at) |
-| 10 | Foster Sister | By nursing (Raza'at) |
-| 11 | Mother-in-law / Saas | By marriage (after nikah) |
-| 12 | Stepdaughter / Rabeeba | By marriage (after consummation) |
-| 13 | Son's wife / Daughter-in-law / Bahu | By marriage (biological son) |
-| 14 | Two sisters simultaneously | By marriage (concurrent) |
-| 15 | Another man's wife / in Iddat | By existing marriage/Iddat |
-| 16 | Polytheist / Mushrik woman | By religion |
-| 17 | One's own female slave (historical) | By ownership (obsolete) |
-| 18 | Male slave's female owner (historical) | By ownership (obsolete) |
-| 19 | Fifth wife (while 4 are in nikah) | By numerical limit |
+**Definition:** The mother (and grandmothers) of one's wife — she becomes permanently forbidden as soon as the nikāḥ with the daughter is contracted, **regardless of whether consummation has occurred**.
+
+**Who is included:**
+- Wife's biological mother
+- Wife's maternal and paternal grandmothers (all female ascendants of the wife)
+- Wife's foster mother (Raza'ī Māñ) and her grandmothers through fosterage
+
+**Key point:** Unlike the stepdaughter (see ⑫ below), the prohibition on the mother-in-law is **absolute from the moment of nikāḥ** — it does not depend on consummation. Even if a man contracts nikāḥ with a woman and then divorces her the same day before any physical contact, the wife's mother remains permanently forbidden to him.
+
+---
+
+### ⑫ Stepdaughter / Wife's Daughter — Rabībah (ربیبہ)
+
+**Definition:** The daughter of one's wife from a previous marriage (or from outside marriage) — the daughter who is under the man's guardianship.
+
+**Condition for prohibition:** This woman is only forbidden **IF consummation (ḥambistārī/dukhūl) has occurred** with her mother.
+
+**Quranic text:** *"...and your stepdaughters who are in your guardianship, [born] of your wives with whom you have consummated the marriage — but if you have not consummated it, there is no blame upon you."*
+
+**Practical scenario:**
+- Man marries a widow who has a daughter from her previous marriage
+- If consummation occurs with the mother → the daughter becomes permanently forbidden
+- If the man divorces the widow before any consummation → he may marry her daughter (there is no prohibition in this case)
+
+**Who is included:**
+- All daughters of the wife, whether from a previous husband, from zinā, or by adoption — as long as consummation with the mother occurred
+- Granddaughters of the wife (through any of her children) — also become forbidden after consummation
+
+---
+
+### ⑬ Biological Son's Wife / Daughter-in-Law — Bahū (بَہُو / حَلِيلَةُ الابْنِ)
+
+**Definition:** The wife of one's own biological (nasbi) son — she becomes permanently forbidden to the father.
+
+**Quranic text:** *"...and the wives of your sons who are from your own loins (aslab)."*
+
+**Key points:**
+- The prohibition applies **regardless of whether the son consummated the marriage** or not
+- It applies **regardless of whether the son gave talaq or died** — in all cases the daughter-in-law remains forbidden to the father-in-law
+- The Quranic emphasis *"from your own loins"* specifically **excludes adopted sons** — a man may marry the ex-wife of his legally adopted (but not biological) son
+
+---
+
+### ⑭ Two Sisters Simultaneously (دو بہنوں کو ایک ساتھ / جَمْعُ بَیْنَ الْأُخْتَیْن)
+
+**Definition:** A man cannot have two sisters as his wives at the same time.
+
+**Quranic text:** *"...and that you marry two sisters simultaneously, except for what has already passed. Indeed, Allah is ever Forgiving and Merciful."*
+
+**What counts as "sisters" here:** All three types — full (haqiqi), paternal half (allāti), maternal half (akhyāfi). That means a man cannot simultaneously be married to:
+- A woman and her full sister
+- A woman and her paternal half-sister
+- A woman and her maternal half-sister
+
+**When does the prohibition lift?** A man **may** marry his wife's sister after:
+- His wife passes away (*intiqāl*), OR
+- He gives his wife talaq AND her 'iddah period is completed
+
+*(Common social situation mentioned by Sheikh: Sometimes when a wife passes away, her sister is given in marriage to the same brother-in-law — this is permissible after the 'iddah of death is completed. However, what is completely impermissible is marrying the sister while the first wife is still alive.)*
+
+---
+
+#### The Extended Principle — The "Imagine-as-Male" Rule
+
+The Sheikh explains a broader Sharī'ah principle that extends beyond just sisters:
+
+> **Rule:** Any two women such that — if you imagine *either one of them* as a male, and the *other remains female* — the resulting relationship would be one that prohibits marriage... then those two women cannot be in a man's nikāḥ simultaneously.
+
+**Examples of pairs forbidden under this rule:**
+
+| Pair | If One = Male | Resulting Relationship | Can They Marry? |
+|------|--------------|------------------------|-----------------|
+| Phupi (فوپھی) + Bhatiji (بھتیجی) | Phupi = male → becomes Chacha (uncle) | Chacha + Bhatiji (niece) | ❌ No |
+| Phupi (فوپھی) + Bhatiji (بھتیجی) | Bhatiji = male → becomes Bhatija (nephew) | Bhatija + Phupi (aunt) | ❌ No |
+| Khāla (خالہ) + Bhānji (بھانجی) | Khāla = male → becomes Māmū (uncle) | Māmū + Bhānji (niece) | ❌ No |
+| Khāla (خالہ) + Bhānji (بھانجی) | Bhānji = male → becomes Bhānjā | Bhānjā + Khāla (aunt) | ❌ No |
+| Two Sisters | One = brother | Brother + Sister | ❌ No |
+
+**Practical implication:** A man who has his Khāla (maternal aunt) in his nikāḥ cannot simultaneously marry her Bhānji (niece), and vice versa. The same rule applies for Phupi and Bhatiji pairs.
+
+---
+
+### ⑮ A Married Woman / Woman in 'Iddah (شادی شدہ عورت / مَنْکُوحَۂ غَیْر)
+
+**Definition:** A woman who is already in a valid nikāḥ with another Muslim man — she is completely forbidden.
+
+**Three sub-categories:**
+
+| Situation | Status | Permissible? |
+|-----------|--------|--------------|
+| Woman currently in nikāḥ, husband alive | Active marriage | ❌ Absolutely not |
+| Woman in 'Iddah after Talāq | Her connection to previous husband continues during 'iddah | ❌ Not yet |
+| Woman in 'Iddah after husband's death | Her connection continues during mourning period | ❌ Not yet |
+
+**After 'iddah:** Once the 'iddah period is completely over, she is free to remarry. During 'iddah, however, the woman is still considered "in connection" with the previous husband in the eyes of Sharī'ah — hence she cannot enter a new nikāḥ.
+
+**Wisdom:** This protects lineage (nasab), ensures clarity of paternity, and preserves the sanctity of the marital bond.
+
+---
+
+### ⑯ Mushrik / Polytheist Woman (مشرکہ عورت)
+
+**Quranic text:** *"And do not marry polytheist women until they believe. And a believing slave woman is better than a polytheist, even though she might please you."* (Surah Al-Baqarah: 221)
+
+**Who is prohibited:**
+Any woman who:
+- Worships idols (but-parast)
+- Worships stars, sun, moon or celestial bodies (sitāra-parast)
+- Worships trees, animals, or any other creation
+- Commits shirk (associating partners with Allah ﷻ) in any form
+
+**The reason is clear:** Such a marriage would be like bringing together *fire and water* — a believer (mu'min) and a polytheist cannot build a stable, harmonious family life rooted in shared faith. The fundamental difference in worldview creates an irreconcilable conflict.
+
+---
+
+#### **Exception — Ahl al-Kitāb Women (اهل کتاب)**
+
+**Who are Ahl al-Kitāb?** Christians (Nasrānī / Isā'ī) and Jews (Yahūdī) — those who follow a heavenly scripture revealed by Allah ﷻ, and who believe in a prophet.
+
+**Ruling:** Marriage with women of Ahl al-Kitāb is **permissible (jā'iz)** — but with important caveats.
+
+**Why permissible?**
+- They believe in Allah ﷻ
+- They believe in a prophet (even if not accepting Prophet Muhammad ﷺ)
+- They believe in divine books
+- They believe in the Day of Judgment
+- There is a real possibility and hope that through marriage, they may be guided to Islam
+
+**Why nonetheless discouraged?**
+1. The difference in faith may negatively influence the Muslim husband's own deen
+2. When she questions or mocks aspects of Islam, the husband may struggle to respond or may himself be weakened
+3. The husband's own iman could be put at risk in certain situations
+
+**Critical caveat for the modern era:**
+The Sheikh notes that many people who call themselves "Christian" or "Jewish" today no longer actually follow the religion brought by Prophet 'Isā (عليه السلام) or Prophet Mūsā (عليه السلام). A significant portion have:
+- Denied the existence of God
+- Denied the Day of Judgment, heaven, and hell
+- Adopted materialism and naturalism
+- Effectively become apostates from their own religion
+
+Such people are no longer genuinely *Ahl al-Kitāb* in the Sharī'ah sense — they are closer to atheists or naturalists. Marriage with such women is **not** permissible. The dispensation (jawāz) only applies to those who sincerely follow the original teachings of their prophets and believe in Allah ﷻ, the Day of Judgment, and the divine books.
+
+Similarly, if a Muslim man was once a believer (kalimago) but then — *ma'ādhallāh* — explicitly denied Allah ﷻ's existence or denied the resurrection, he becomes *murtadd* (apostate) and no one can marry him. The same logic applies to an Ahl al-Kitāb woman who apostates from her own faith.
+
+---
+
+### ⑰ & ⑱ — Slave Relationships (Historical — No Longer Applicable)
+
+These two categories relate to the historical institution of slavery, which no longer exists:
+
+**⑰ A man cannot marry his own female slave (کنیز / بانڈی)**
+**⑱ A male slave cannot marry his female owner**
+
+Additionally (related ruling): A man who already has a free (*āzād*) woman in his nikāḥ cannot simultaneously add a slave woman to his nikāḥ. The free wife's rights take precedence.
+
+Since the institution of slavery has been abolished globally, these categories have no practical application in the present era. They are mentioned for completeness of knowledge and for understanding classical Islamic texts.
+
+---
+
+### ⑲ A Fifth Wife (پانچویں عورت — When Four Are Already in Nikāh)
+
+**Quranic basis:** *"...then marry those that please you of [other] women, two or three or four."* (Surah An-Nisā: 3)
+
+**Rule:** Islam permits a man to have a **maximum of four wives simultaneously**, subject to the strict condition of:
+- **Justice ('Adl / عدل):** Equal financial support, equal time, equal treatment in all matters
+- **Fulfilling rights (Adāygi-e-Ḥuqūq):** Ensuring every wife receives her full rights
+
+**A fifth wife is absolutely forbidden** while four are already in the nikāḥ. She only becomes permissible when:
+- One of the four passes away (*intiqāl*), OR
+- One is given talāq AND her full *'iddah* period has been completed
+
+---
+
+## 1.4 — Summary Table of All 19 Categories
+
+| # | Category | Arabic/Urdu Name | Basis of Prohibition |
+|---|----------|-----------------|----------------------|
+| 1 | Father's/Grandfather's wife (stepmother) | سوتیلی ماں / بیوی باپ | Blood + marriage ties |
+| 2 | Biological mother & all female ascendants | ماں، دادی، نانی | Blood (Nasab) |
+| 3 | Daughter & all female descendants | بیٹی، پوتی، نواسی | Blood (Nasab) |
+| 4 | Sister — all 3 types | حقیقی / عَلَّاتی / أَخْیَافی بہن | Blood (Nasab) |
+| 5 | Paternal aunt — all 3 types | پھوپھی | Blood (Nasab) |
+| 6 | Maternal aunt — all 3 types | خالہ | Blood (Nasab) |
+| 7 | Brother's daughter — all 3 types | بھتیجی | Blood (Nasab) |
+| 8 | Sister's daughter — all 3 types | بھانجی | Blood (Nasab) |
+| 9 | Foster mother | رَضَاعِی ماں | Milk/Fosterage (Raza'at) |
+| 10 | Foster sister | رَضَاعِی بہن | Milk/Fosterage (Raza'at) |
+| 11 | Mother-in-law & her ascendants | سَاس | Marriage (Muṣāharah) |
+| 12 | Stepdaughter (after consummation) | ربیبہ | Marriage (Muṣāharah) |
+| 13 | Biological son's wife / daughter-in-law | بَہُو | Marriage (Muṣāharah) |
+| 14 | Two sisters simultaneously | دو بہنیں اکٹھی | Concurrent marriage rule |
+| 15 | Married woman / woman in 'iddah | شادی شدہ / عورت در عدت | Existing marital bond |
+| 16 | Polytheist/mushrik woman | مشرکہ | Religious prohibition |
+| 17 | One's own female slave (historical) | کنیز | Ownership (obsolete) |
+| 18 | Male slave's female owner (historical) | — | Ownership (obsolete) |
+| 19 | Fifth wife while four are in nikāḥ | پانچویں بیوی | Numerical limit |
 
 ---
 
 ---
 
-# TOPIC 2: حُرْمَتِ رَضَاعَت
-## Prohibitions Due to Milk/Fosterage Relationships
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TOPIC 2 — حُرْمَتِ رَضَاعَت
+# Prohibitions Due to Milk/Fosterage Relationships
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ---
 
-### 📖 Quranic Basis
+## 2.1 — What Is Raza'at?
 
-> **وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُم مِّنَ الرَّضَاعَةِ**  
-> *"And your foster mothers who nursed you, and your sisters through nursing."*  
-> *(Surah Nisa: 23)*
+**Raza'at (رَضَاعَت)** refers to the act of **nursing/suckling** — when an infant drinks breast milk from a woman who is not its biological mother. When this nursing occurs within the qualifying age and amount, it creates a **permanent family bond** (*rishtah*) between the nursed child and the nursing woman's family, bringing with it the same prohibitions on marriage that exist in blood relationships.
+
+The word **Raza'ī (رَضَاعی)** is used as an adjective — Raza'ī Māñ (foster mother), Raza'ī Bahan (foster sister), etc.
+
+> *Note on spelling:* The word "Raza'ī" is spelled with **Nūn (ن)** in Arabic — رَضَاعَت — not to be confused with "razā'ī" (رَجَائی) the quilted blanket, which uses a **jīm (ج)**.*
+
+---
+
+## 2.2 — Quranic Basis
+
+> **وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُم مِّنَ الرَّضَاعَةِ**
+>
+> *"...and your foster mothers who nursed you, and your sisters through nursing."*
+> *(Surah An-Nisā: 23)*
 
 This verse explicitly prohibits marriage with:
-1. The woman who nursed you (Foster Mother / **Raza'i Maa**)
-2. Fellow nurslings of the same woman (Foster Sister / **Raza'i Bahan**)
+1. **Raza'ī Māñ** — the woman who nursed you
+2. **Raza'ī Bahan** — a fellow nursling of the same woman (your foster sister)
 
 ---
 
-### 🌟 The Blessed Example — Hazrat Halima Sa'adiyya (رضی اللہ عنہا)
+## 2.3 — The Living Example: Hazrat Halīma Sa'adiyya (رضی اللہ عنہا)
 
-The most famous example of a foster mother in Islam:
-- **Hazrat Halima Sa'adiyya (رضی اللہ عنہا)** nursed Prophet Muhammad (ﷺ) in his infancy
-- Her status was so elevated that whenever she visited, the Prophet (ﷺ) **stood up in her honor and respect**
-- This demonstrates the immense reverence due to a foster mother in Islam
+The most beloved and famous example of a foster mother in Islamic history is **Hazrat Halīma Sa'adiyya (رضی اللہ عنہا)**, who nursed the Prophet Muhammad ﷺ during his infancy.
 
-**Prophet's Foster Sister:** Shaiba, the daughter of Hazrat Halima (رضی اللہ عنہا), was the Prophet's (ﷺ) **Raza'i Bahan** (foster sister)
+**Her status and the Prophet's ﷺ honour toward her:**
+When Hazrat Halīma would visit, the Prophet ﷺ would **stand up in her honour and respect** — demonstrating the immense reverence Islam gives to the foster mother relationship.
+
+Imagine the status of the Prophet ﷺ — the master of all prophets, the beloved of Allah ﷻ — yet he stood to greet his foster mother. This tells us everything about how the Raza'ī Māñ should be treated.
+
+**The Prophet's ﷺ foster sister:**
+**Shaiba**, the daughter of Hazrat Halīma Sa'adiyya (رضی اللہ عنہا), was the Prophet's ﷺ **Raza'ī Bahan (foster sister)** — by virtue of them both having nursed from the same mother.
 
 ---
 
-### 📜 The Fundamental Hadith — The Law of Raza'at
+## 2.4 — The Master Hadīth: The Universal Law of Raza'at
 
-**From Sahih Bukhari**, narrated by Hazrat Abdullah ibn Abbas (رضی اللہ عنہ):
+This is one of the most important hadīths in this chapter, narrated in **Ṣaḥīḥ al-Bukhārī**:
 
-The incident concerns Hazrat Hamza (رضی اللہ عنہ), the Prophet's uncle, who was martyred. After his martyrdom, people suggested that the Prophet (ﷺ) should marry Hazrat Hamza's daughter. The Prophet (ﷺ) responded:
+**Narrator:** Hazrat 'Abdullāh ibn 'Abbās (رضی اللہ عنہما)
 
-> **لَا تَحِلُّ لِي**  
+**The incident:** Hazrat Hamza (رضی اللہ عنہ) — the Prophet's ﷺ uncle — was martyred at the Battle of Uḥud. After his martyrdom, people suggested to the Prophet ﷺ that he should marry Hazrat Hamza's daughter. The Prophet ﷺ replied:
+
+> **لَا تَحِلُّ لِي**
 > *"She is not permissible for me."*
 
-He then stated the great universal law:
+He then stated the universal law:
 
-> **يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ**  
-> **"Everything that is forbidden due to blood relations is equally forbidden due to foster/milk relations."**
+> **يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ**
+> **"Everything that is forbidden due to blood/lineage (nasab) is equally forbidden due to fosterage (raza'at)."**
 
-**Explanation:** Hazrat Hamza was the Prophet's **Raza'i (foster) brother** — both had nursed from the same woman. Therefore, Hazrat Hamza's daughter was equivalent to the Prophet's niece (through foster-brotherhood), and marrying one's niece is forbidden — hence she was forbidden.
+He then explained: *"She is the daughter of my Raza'ī (foster) brother — Hamza."*
 
----
-
-### 📏 The Complete Scope of Raza'at Prohibitions
-
-Just as the following are forbidden by blood (*nasab*), they are **equally forbidden by milk relationship (*raza'at*)**:
-
-| By Blood (Nasab) | Equivalent by Milk (Raza'at) |
-|------------------|------------------------------|
-| Biological Mother | Foster Mother (Raza'i Maa) |
-| Biological Sister | Foster Sister (Raza'i Bahan) |
-| Biological Daughter | Foster Daughter (Raza'i Beti) |
-| Paternal Aunt (Phupi) | Foster Phupi |
-| Maternal Aunt (Khala) | Foster Khala |
-| Niece (Bhatiji) | Foster Niece (through Raza'i brother) |
-| Niece (Bhanji) | Foster Niece (through Raza'i sister) |
+**How were they Raza'ī brothers?**
+Hazrat Hamza (رضی اللہ عنہ) and the Prophet ﷺ had both nursed from the **same woman** — she had nursed them both. This made them Raza'ī brothers. Therefore, Hazrat Hamza's daughter was equivalent to the Prophet's niece (through the foster brotherhood), and marrying one's niece is forbidden — hence she was permanently forbidden to him.
 
 ---
 
-### ⏰ Age Limit for Raza'at to Be Established
+## 2.5 — Full Scope of Raza'at Prohibitions
 
-**Critical Rule:** Raza'at (foster relationship creating prohibitions) is only established if the child drank the milk **within the first 30 Islamic months (ڈھائی سال / 2.5 lunar years)**.
+Based on the above hadīth, every relationship that is prohibited through blood (*nasab*) is **equally prohibited through milk (*raza'at*)**.
 
-| Age | Ruling |
-|-----|--------|
-| **Within 30 months (2.5 lunar years)** | Raza'at is established — permanent prohibition created |
+| Forbidden by Blood (Nasab) | Forbidden by Milk (Raza'at) |
+|----------------------------|------------------------------|
+| Biological Mother | Raza'ī Māñ (foster mother) |
+| Biological Sister | Raza'ī Bahan (foster sister) |
+| Biological Daughter | Raza'ī Beti (foster daughter) |
+| Paternal Aunt (Phupi) | Raza'ī Phupi |
+| Maternal Aunt (Khāla) | Raza'ī Khāla |
+| Niece — brother's daughter | Raza'ī Bhatiji (via foster brother) |
+| Niece — sister's daughter | Raza'ī Bhānji (via foster sister) |
+
+**Extended prohibition — the father's side:**
+The prohibition is not limited to the nursing woman alone. When a child nurses from a woman, that child becomes connected to **both** the nursing woman AND her husband (the *sabab*/cause of the milk). Therefore:
+- The nursing woman's husband becomes the child's **Raza'ī Bāp** (foster father)
+- The husband's sisters become the child's **Raza'ī Phupis**
+- The husband's brothers become the child's **Raza'ī Chachas/Mamus**
+- The husband's nieces (from his brothers) become the child's **Raza'ī Bhatijis**
+- All these women become prohibited for the nursed child to marry
+
+**Example:** Baby Zaid nurses from Fatima. Fatima's husband Ahmad:
+→ Ahmad becomes Zaid's Raza'ī Bāp
+→ Ahmad's sisters become Zaid's Raza'ī Phupis (forbidden to Zaid)
+→ Ahmad's nieces become Zaid's Raza'ī Bhatijis (forbidden to Zaid)
+
+---
+
+## 2.6 — The Age Limit for Raza'at to Be Established
+
+**Critical rule — this is very commonly misunderstood:**
+
+| Age at Time of Nursing | Effect on Raza'at |
+|------------------------|-------------------|
+| **Within 30 Islamic months (ڈھائی سال — 2.5 lunar years)** | Raza'at IS established — permanent prohibition created |
 | **After 30 months** | Raza'at is NOT established — no prohibition created |
 
-**Important Distinction:**
-- It is **permissible (jaiz)** to nurse a child up to **24 months (2 Islamic years)**
-- After 24 months, nursing is **impermissible (haram/gunah)**
-- But raza'at relationships are established up to **30 months** — even if nursing after 24 months is a sin, the prohibition is still created
+**Why 30 months (not 24)?**
+- The maximum permitted duration for nursing a child is **24 Islamic months (2 full lunar years)** — after which nursing becomes impermissible/unlawful
+- However, the **legal threshold for establishing raza'at** extends slightly further to **30 months**
+- Practically: if a child somehow nurses after 24 months (a sinful act), the raza'at bond still forms up until 30 months
 
-> **Practical Advice from Sheikh:** Begin transitioning the baby from breast milk to solid foods around 18 months, so that by 24 months the baby no longer seeks breast milk. Some mothers keep nursing until late because the child cries — but the habit of dependency was created by the mother. Gradually introduce other foods to wean the child before the 2-year limit.
+**Key distinction:**
+- Nursing after 24 months = **sinful (ḥarām)**
+- But if it happened, raza'at = **still established** up to 30 months
+
+**Incorrect regional belief:** Some people say the limit is 2 years for girls and 2.5 years for boys — **this is wrong**. The limit of 24 months (maximum nursing duration) and 30 months (threshold for raza'at) applies to **both** boys and girls equally.
 
 ---
 
-### 🔁 How Raza'at Prohibitions Extend to the Father's Side
+## 2.7 — Practical Guidance for Nursing (Weaning Advice from Sheikh)
 
-The prohibition is not limited to the nursing woman's children alone. It **extends to the husband of the nursing woman** as well, because he is the *sabab* (cause) of the milk.
+The Sheikh gives a detailed, practical guideline for mothers:
+
+**The goal:** By the time the baby reaches 24 months, it should no longer be seeking breast milk.
+
+**How to achieve this:**
+1. When the baby is around **18 months old**, begin gradually introducing solid and semi-solid foods
+2. Doctors also prescribe supplementary foods during this period (cereals, purees, etc.)
+3. Continue nursing but **reduce frequency** as other foods are introduced
+4. Gradually shift the baby's hunger dependence from breast milk to other foods
+5. By 24 months, the transition should be complete
+
+**Warning against delay:**
+If a mother keeps nursing past 24 months, the baby becomes completely dependent on breast milk. When she later tries to stop, the baby cries and protests. The sheikh says: *"You yourself created this habit — now you complain that the baby won't stop!"* Gradual weaning before 24 months prevents this problem.
+
+---
+
+## 2.8 — Important Rules and Common Misconceptions
+
+### Misconception 1 — "Only the simultaneously nursing girl is forbidden"
+
+**❌ Incorrect belief:** Some people believe that only the specific girl who was nursing at the **same time** (simultaneously at the same breast) becomes a foster sister — that girls born before or after the nursing period are not affected.
+
+**✅ Correct ruling:** When a child nurses from a woman, **ALL daughters of that woman become forbidden** to that child — whether those daughters:
+- Were born **before** the nursing occurred (older daughters)
+- Were born **during** the nursing period
+- Were born **after** the nursing period (younger daughters born years later)
+
+**This even includes twin sisters** — all daughters equally become forbidden foster sisters.
 
 **Example:**
-- A baby boy (Zaid) nurses from a woman (Fatima)
-- Fatima's husband (Ahmad) becomes the **Raza'i Father** of Zaid
-- Ahmad's sisters now become Zaid's **Raza'i Phupi (Aunts)**
-- Ahmad's nieces now become Zaid's **Raza'i Bhatijis**
-- All these women become prohibited for Zaid to marry
+- Woman has 3 daughters: Daughter A (born before nursing), Daughter B (born same year as nursing), Daughter C (born 5 years after nursing)
+- Boy Hamid nurses from this woman
+- Hamid cannot marry Daughters A, B, OR C — all three are his Raza'ī sisters
 
 ---
 
-### ⚠️ Common Misconceptions About Raza'at (Corrected)
+### Misconception 2 — "My foster brother's daughters are also forbidden to me"
 
-#### Misconception 1: "Only the girl nursing at the same time is forbidden"
-**Wrong.** It is commonly believed that only the girl who was nursing simultaneously (at the same time, same breast) becomes forbidden. This is **incorrect**.
+**❌ Incorrect belief:** Since the hadīth says "everything forbidden by nasab is forbidden by raza'at," people assume that just as your blood brother's daughter (bhatiji) is forbidden, so too is your *foster* brother's daughter.
 
-**Correct Rule:** ALL daughters of the nursing woman — whether born before the nursing, during it, or after it — become foster sisters and are forbidden.
+**✅ Correct ruling:** This is an **exception** (*istisnā*) in the raza'at rules. The raza'at prohibition applies to your **own direct raza'ī relationship** — not through the raza'ī relationship of your brother.
 
-**Example:** A nursing woman has an older daughter (born before she nursed Zaid) and a younger daughter (born years later). **Both** are Zaid's Raza'i sisters and forbidden to him.
+**The logic:**
+- Your blood brother's daughter (bhatiji) is forbidden → because she is your niece through your **own blood**
+- But your foster brother's daughter is forbidden **to your foster brother** — not to you
+- Because you did not nurse from his foster mother; your brother did
+- Therefore, your foster brother's daughters are **permissible** for you to marry
 
-#### Misconception 2: "My foster brother's daughters are forbidden to me"
-**Wrong.** This is an exception from the blood-relation parallel.
+**Clearer example:**
+- Your blood brother Bilal nursed from Woman X → Woman X is Bilal's Raza'ī Māñ
+- You did NOT nurse from Woman X
+- Therefore: Woman X is NOT your Raza'ī Māñ — you CAN marry her
+- Woman X's daughters are Bilal's Raza'ī sisters — **forbidden to Bilal, but permissible to you**
 
-**Correct Rule:** The prohibition through milk applies to **your own direct raza'i relationship**, not through your brother's raza'at.
+**Summary table:**
 
-| Situation | Ruling |
-|-----------|--------|
-| Your brother nursed from Woman X | Woman X is your brother's Raza'i Maa, NOT yours |
-| You can marry Woman X | ✅ Permissible |
-| Your brother's Raza'i sisters | Forbidden to him, NOT forbidden to you |
-| You can marry your brother's Raza'i sisters | ✅ Permissible (unlike with blood sisters) |
-
----
-
-### 🏡 Social Warning: Careless Nursing
-
-**A serious social concern raised by Sheikh:**
-
-In villages and rural areas, out of affection and sympathy, women nurse other people's crying children without thinking. The woman may then:
-- Forget she nursed the child
-- Not inform the child's parents
-- Not inform her own family
-
-Years later, when a marriage proposal is made between that nursed child and her daughter/granddaughter, a *raza'at* prohibition may be discovered — often too late, after proposals are exchanged or the wedding has already taken place.
-
-**Guidelines:**
-1. **Do not nurse another's child unnecessarily.** If the child is crying and there is genuine need (no food available), nursing may be permissible — but make it known.
-2. **If you do nurse another's child, announce it immediately** to both families, clearly stating: *"I have nursed this child — he/she is now my Raza'i child, and the following prohibitions now apply..."*
-3. The more carelessly this is spread, the more marriage options close for children in the community.
-4. When children grow up, they should view each other with respect: "She is my Raza'i Phupi," "She is my Raza'i Bahan" — this prevents unlawful attraction.
+| Relationship | Blood Rule | Raza'at Rule |
+|-------------|------------|--------------|
+| Your foster mother | ❌ Forbidden to you | ❌ Forbidden |
+| Your foster sister | ❌ Forbidden to you | ❌ Forbidden |
+| Your **brother's** foster mother | ❌ Forbidden to your brother | ✅ Permissible to you |
+| Your **brother's** foster sisters | ❌ Forbidden to your brother | ✅ Permissible to you |
 
 ---
 
----
+## 2.9 — The Social Warning: Careless Nursing and Its Consequences
 
-# TOPIC 3: مَسَائِلِ مَهْر
-## Rulings of Mahr (The Marital Gift)
+The Sheikh raises a critically important social issue:
 
----
+### The Problem:
+In rural areas and villages especially, women — out of deep affection and sympathy for a crying baby — casually nurse other people's children. The common scene:
+- A neighbour's baby is crying
+- A woman nearby has milk
+- She nurses the baby to calm it
+- She **forgets** about it
+- She **does not tell** her family
+- She **does not inform** the baby's family
+- **Years pass**
 
-### 🌸 What Is Mahr?
+Then when that child grows up, families begin discussing marriage proposals. Perhaps the grown child is attracted to one of the nursing woman's daughters, or the grandmother's granddaughter, and suddenly someone remembers — or the information comes out — that there was a raza'ī bond.
 
-**Mahr** (also called **Haq Mahr**) is the **obligatory financial gift** that a husband must give to his wife upon marriage. It is her **exclusive right** (*haq*), and she is the sole owner of it.
+### The Consequences:
+- If the discovery is made before nikāḥ: immense difficulty and heartbreak in breaking off the proposal
+- If the discovery is made **after nikāḥ** — or worse, after several years of marriage: an extremely distressing situation requiring the marriage to be annulled
+- If no one ever discovers it: the nikāḥ is invalid in the sight of Allah ﷻ — a hidden sin with grave consequences
 
-> **Quranic Command:**  
-> **فَآتُوهُنَّ أُجُورَهُنَّ فَرِيضَةً**  
-> *"So give the women their mahr as an obligation."* (Surah Nisa)
+### The Solution — Islamic Guidelines:
 
-> **On giving it willingly:**  
-> **وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً فَإِن طِبْنَ لَكُمْ عَن شَيْءٍ مِّنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَّرِيئًا**  
-> *"Give women their mahr as a gift. If they willingly give back any part of it, then consume it with ease and pleasure."*
+**Rule 1:** Do not nurse another's child **without necessity**. If a baby is genuinely in distress and there is truly no other option, one may nurse it — but:
 
----
+**Rule 2:** If you do nurse another's child, **immediately inform:**
+- Your own family and husband
+- The child's parents/family
+- All concerned parties
 
-### ⚠️ The Sin of Not Paying Mahr
+State clearly: *"I have nursed this child — he/she is now my Raza'ī son/daughter. The following marriage prohibitions now apply between our families..."*
 
-The Prophet Muhammad (ﷺ) gave a severe warning:
+**Rule 3:** Do not spread the practice of nursing others' children casually, because:
+- Every time it happens, marriage possibilities are permanently closed off
+- In communities where nursing is done carelessly and widely, entire extended families become "off-limits" for marriage to each other, severely restricting options
 
-> **Hadith:** "Whoever marries a woman with the **intention of not paying her mahr** — on the day he dies, he will die as a **fornicator (badkar)**. And whoever buys something with the **intention of not paying** for it — on the day he dies, he will die as a **thief (kha'in)**. And the kha'in is in Hellfire."
-
-**Lesson:** The *niyyah* (intention) at the time of nikah must be to pay the mahr. A bad intention from the outset is a grave sin.
-
----
-
-### 🚫 Forcing Wife to Waive Mahr (مَعمُولِ مَکرُوہ)
-
-It is **Makruh (disliked and blameworthy)** to pressure or emotionally manipulate a wife into forgiving/waiving her mahr.
-
-> *Sheikh's observation:* Some men "sweet-talk" their wives — "You have to forgive me... How can you doubt my love?" — using emotional pressure to get the wife to waive her mahr. This is impermissible. The mahr belongs to the wife; if she wishes to voluntarily gift it back, that is her choice — but extracting it through emotional manipulation is Makruh.
-
-**What is permissible:** If the wife, of her own free will and sincere heart, returns part or all of the mahr as a gift — the husband may accept it with no sin.
-
----
-
-### 💊 A Spiritual Benefit of Proper Mahr Payment (from Hazrat Ali كرم الله وجهه)
-
-Hazrat Ali (كرم الله وجهه كريم) narrated a remarkable benefit:
-
-> *If a husband pays the mahr and the wife voluntarily returns some of it, and the husband uses that money to buy **honey** and collects **rainwater** and mixes the two and drinks them — **he will find cure from illness**.*
-
-> **Note:** This benefit only comes if the mahr was properly paid first — the wife voluntarily returns it — the money is used for honey — mixed with rainwater. If the mahr was never paid, there is no honey to buy from lawful money.
-
----
-
-### 📏 Minimum and Maximum Amount of Mahr
-
-#### Minimum Mahr:
-> **Hadith:** *"There is no mahr less than 10 dirhams."*  
-> *(Al-mahr la yaqil-lu min ashrati darahim)*
-
-**What is a Dirham?** In the Prophet's (ﷺ) era:
-- **Dirham** = Silver coin
-- **Dinar** = Gold coin
-
-Minimum mahr = **10 silver dirhams**
-
-#### Maximum Mahr:
-There is **no upper limit**. A man may set whatever amount he wishes. However:
-
-> **Hadith:** *"The best mahr is that which can be easily paid."*
-
-Setting an excessively high mahr that the husband cannot realistically pay is **not recommended** — the mahr should be an amount the husband can genuinely fulfill.
-
----
-
-### 📂 Three Types of Mahr
-
-#### **Type 1 — مَهرِ مُعَجَّل (Mahr-e-Mu'ajjal) — Prompt Mahr**
-
-- **Definition:** The mahr agreed to be paid **before consummation** of the marriage
-- Typically paid at the time of *rukhsati* (sending the bride to her husband's home)
-- **Mu'ajjal** (معجل) comes from the root *ta'jeel* (urgency/prompt payment)
-
-#### **Type 2 — مَهرِ مُؤَجَّل (Mahr-e-Mu'ajjal) — Deferred Mahr**
-
-- **Definition:** The mahr agreed to be paid at a **future date** or upon a specific event (such as death or divorce)
-- **Mu'ajjal** (مؤجل) with *waw* = deferred
-- Not paying it immediately at rukhsati
-
-#### **Type 3 — مَهرِ مِثل (Mahr-e-Mithl) — Equivalent Mahr**
-
-- **Definition:** When no mahr was specified at the time of nikah
-- In such cases, the mahr is determined by **comparing to the mahr of similar women** in the bride's family (sisters, paternal aunts, cousins of similar background, age, education, beauty)
-- The *Qazi/Judge* determines the amount based on these equivalents
-
----
-
-### 📿 Mahr of the Prophet's (ﷺ) Wives — Mahr-e-Nubuwwat
-
-The Prophet (ﷺ) set mahr for his blessed wives at:
-
-> **500 Dirhams** (silver coins)
-
-**Modern Equivalent (calculated as of 26 January 2016 for reference):**
-- 500 dirhams = **131.25 Tola** of silver = **1531 grams** of silver
-- Market value at that time: approximately **83,906 PKR** (this figure changes with silver prices)
-
----
-
-### 💎 Mahr of Hazrat Fatima Zahra (رضی اللہ عنہا)
-
-The mahr of the **Queen of Paradise**, Hazrat Fatima al-Zahra (رضی اللہ عنہا), that was obligatory upon Hazrat Ali (كرم الله وجهه):
-
-> **400 Misqal** of silver
-
-**Modern Equivalent:**
-- 400 Misqal = **150 Tola** of silver = **1749.75 grams** of silver  
-- Market value (reference: 26 Jan 2016): approximately **95,986 PKR**
-
-> *If someone wishes to set their mahr with this blessed amount, they may do so — and there is immense spiritual virtue (azemat) in doing so, insha'Allah.*
-
----
-
-### 📋 Practical Guidance on Setting Mahr
-
-A common problem observed by Sheikh: At the time of nikah, when the Qazi asks *"How much mahr?"* — the families say *"Nisf Mu'ajjal, Nisf Ghair-Mu'ajjal"* without knowing what these terms mean. Then disputes arise later.
-
-**Key guidance:**
-1. **Learn the terminology** before the nikah — know what Mu'ajjal, Mu'ajjal, and Mithl mean
-2. **Set a clear and specific amount** — the Qazi should write it clearly; vague references are problematic
-3. **Set an amount the husband can realistically pay** — not an impossibly large figure
-4. **Have sincere intention to pay** — the niyyah at nikah is crucial
-5. If setting **Mahr-e-Fatimi** (the mahr of Hazrat Fatima), state the current silver price and calculate accordingly so the amount is clear
+**Rule 4:** When children who have a raza'ī bond grow up together, they should be taught their relationship: *"She is your Raza'ī Bahan — treat her with the respect due to a sister. You cannot marry her."* This prevents inappropriate feelings from developing in the first place.
 
 ---
 
 ---
 
-# TOPIC 4: قَوَاعِدِ المَدَنِی قَاعِدَہ
-## Rules of Madani Qa'idah — Quranic Recitation Basics
-
-*Note: This portion of the lesson is from the daily Madani Qa'idah session on Madani Channel.*
-
----
-
-### 📚 Dua Before Study
-
-**Dua for remembrance before reading an Islamic lesson:**
-
-> *"Allahumma a'rrif-na rahmataka ya Zal-Jalaali wal-Ikraam"*  
-> (May Allah show us His mercy and grant us understanding)
-
-**Virtue:** Whoever recites this dua before studying a religious book or Islamic lesson — by the grace of Allah, whatever is studied will be retained in memory.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TOPIC 3 — مَسَائِلِ مَهْر
+# Rulings of Mahr — The Obligatory Marital Gift
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ---
 
-### 🔤 Lesson 3: Harakat — The Vowel Signs
+## 3.1 — What Is Mahr?
 
-**Subject: Harakat ki Takhti (The Board of Vowel Signs)**
+**Mahr (مَهْر)** — also called **Ḥaq Mahr (حَقِّ مَهْر)** — is the **obligatory financial gift** that a husband must pay to his wife in marriage. It is:
 
----
+- **Her exclusive right** (ḥaq) — belongs entirely to her
+- **Non-negotiable** — not a symbolic gesture but a binding obligation
+- **Her property** — she is the sole owner; no one else has any claim over it, not even her parents
 
-#### What Are Harakat?
-
-| Term | Definition |
-|------|------------|
-| **حَرَکَت (Harakat — singular)** | One vowel sign on a letter |
-| **حَرَکَات (Harakat — plural)** | Three vowel signs together |
-
-**The Three Harakat:**
-
-| Harakat | Arabic Name | Pronunciation | Position |
-|---------|-------------|---------------|----------|
-| **زَبَر** (Zabar) | Fathah (ـَ) | "A" sound | ABOVE the letter |
-| **زِیر** (Zer) | Kasrah (ـِ) | "I/E" sound | BELOW the letter |
-| **پیش** (Pesh) | Dammah (ـُ) | "U/O" sound | ABOVE the letter |
-
-> *Rule to remember: Zabar is above, Zer is below, Pesh is above.*
+> *"In nikāḥ, a woman gives herself to her husband — she submits to his authority and rights. In return, Sharī'ah has established a financial right for her: Mahr. It is her compensation, her dignity, her legal entitlement."*
 
 ---
 
-#### Rules of Correct Pronunciation (اَدَائِیگِی)
+## 3.2 — Quranic Command
 
-**Rule 1 — Zabar (زَبَر) / Fathah:**
-> Pronounced by **opening the mouth and voice widely**  
-> Example: **ء + زبر = اَ**  (Hamza + Zabar = "A")  
-> ✅ Correct: **اَ** (open "A")  
-> ❌ Wrong: **اے** (the "ae/e" sound — this makes it Majhool/مَجہُول)
+> **فَآتُوهُنَّ أُجُورَهُنَّ فَرِيضَةً**
+> *"So give the women their mahr as an obligation."*
+> *(Surah An-Nisā)*
 
-**Rule 2 — Zer (زِیر) / Kasrah:**
-> Pronounced by **dropping/lowering the voice**  
-> Example: **ء + زیر = اِ**  (Hamza + Zer = "I")  
-> ✅ Correct: **اِ** (clean "I" — voice dropped)  
-> ❌ Wrong: **اے** (the "e" sound — if the voice spreads, it becomes Majhool)
+> **وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً فَإِن طِبْنَ لَكُمْ عَن شَيْءٍ مِّنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَّرِيئًا**
+> *"Give women their mahr as a sincere gift. Then if they willingly give back any part of it to you, consume it [enjoy it] with wholesome pleasure."*
+> *(Surah An-Nisā: 4)*
 
-**Rule 3 — Pesh (پیش) / Dammah:**
-> Pronounced by **making the lips round**  
-> Example: **ء + پیش = اُ**  (Hamza + Pesh = "U")  
-> ✅ Correct: **اُ** (round lips → "U" sound)  
-> ❌ Wrong: **او** (if lips are not fully rounded, it becomes "O" — Majhool)
+**Key words:**
+- **Farīḍah (فَرِيضَةً)** — An obligation, a duty — not optional
+- **Niḥlah (نِحْلَةً)** — A sincere gift, given wholeheartedly — not reluctantly
+- **Ṭāba (طَابَ)** — If she willingly gives it back — only then may the husband benefit from it
 
 ---
 
-#### The Golden Rule of Recitation
+## 3.3 — The Sin of Not Paying Mahr
 
-> **بغیر کھینچے، بغیر جھٹکا دیئے، مَعرُوف پڑھیں**  
-> *"Without elongating (pulling), without jerking — read in the Ma'roof (correct Arab) manner."*
+The Prophet ﷺ gave a tremendously severe warning:
 
-| Error Type | Description | Example |
-|------------|-------------|---------|
-| **کھینچنا (Khenchna)** — Elongating | Stretching the vowel too long | **آ** instead of **اَ** |
-| **جھٹکا دینا (Jhatka)** — Jerking | Sharply cutting/hitting the sound | **اَ!** (harsh stop) |
-| **مَجہُول (Majhool)** | Mixed/unclear vowel sound | **اے** instead of **اِ** |
-| **مَعرُوف (Ma'roof)** | Correct, standard Arab pronunciation | ✅ The goal |
+> **Hadīth:** *"Whoever marries a woman with the intention of NOT giving her the mahr — on the day he dies, he will die as a fornicator (Bāzakār/زانی). And whoever purchases something with the intention of NOT paying for it — on the day he dies, he will die as a thief and deceiver (Khā'in/خائن). And the Khā'in is in Hellfire."*
 
-**Why this rule is crucial:**
-> This is the very **foundation** (*bunyaad*) of Quranic recitation. If a mistake becomes habit here — in the basics of harakat — it carries through the entire Madani Qa'idah and then into the entire Quran. The habit formed here shapes all future recitation.
+**Three lessons from this hadīth:**
+
+1. **Niyyah (intention) matters enormously** — a bad intention from the start of the nikāḥ makes it a form of deceit
+2. **Mahr is not optional** — treating it as a mere formality while never intending to pay is a grave sin
+3. **The comparison to theft** — just as taking goods without intending to pay = theft, taking a woman's rights without intending to give mahr = spiritual theft
 
 ---
 
-#### Special Rules for Alif and Ra
+## 3.4 — Forcing the Wife to Waive Mahr (Makrūh)
 
-**Rule for Alif (الف):**
-> If any *harakat* (vowel sign) comes upon an Alif, it is **no longer read as "Alif"** but as a **Hamza** (ء).  
-> **Alif + Harakat = Hamza**  
-> Example: **اَ** is not "Alif" but "Hamza + Zabar" = **اَ**
+It is **Makrūh (مکروہ)** — blameworthy, disliked by Sharī'ah — to pressure, manipulate, emotionally coerce, or emotionally manipulate a wife into waiving/forgiving her mahr.
 
-**Rule for Ra (ر):**
-> - If **Zabar (ـَ) or Pesh (ـُ)** appears on Ra → Read Ra **Pur (پُر)** = heavy/thick  
-> - If **Zer (ـِ)** appears under Ra → Read Ra **Bareek (باریک)** = light/thin
+### Common manipulative tactics (Sheikh explicitly names):
+- *"Forgive me — look at our love!"*
+- *"You doubt my love? After everything I've done for you?"*
+- *"If you really loved me, you wouldn't want the mahr..."*
+- Using emotional leverage to make the wife feel guilty for wanting what is her right
 
----
+### What is permissible:
+If the wife — of her **own free will, sincerely and happily** — decides to gift back part or all of her mahr to her husband, that is her right and privilege. The husband may then accept it without sin.
 
-#### Tanween (تَنوِین) — Double Vowel Signs
-
-Tanween (double zabar, double zer, double pesh) is built directly on harakat:
-
-| Tanween | Sound |
-|---------|-------|
-| Double Zabar (ـً) | **اَن** ("an") |
-| Double Zer (ـٍ) | **اِن** ("in") |
-| Double Pesh (ـٌ) | **اُن** ("un") |
-
-> *Principle: As the harakat is pronounced, so the tanween will be pronounced. Master harakat first — tanween follows naturally.*
+The Quranic phrase *"if they willingly give back"* (fainn ṭibna) uses the word *ṭāba* — meaning she was internally happy and content in doing so. Any coercion or manipulation removes this quality of willingness.
 
 ---
 
-#### Practical Letter Exercises
+## 3.5 — A Remarkable Spiritual Benefit of Proper Mahr
 
-The lesson practices harakat on individual letters to build correct pronunciation habits. The pattern for each letter is:
+Hazrat 'Alī ibn Abī Ṭālib (كَرَّمَ اللَّهُ وَجْهَهُ الْكَرِيم) narrated a beautiful benefit:
+
+> *"If a husband pays the mahr fully → the wife willingly returns some of it back → the husband uses that returned money to buy **honey** → he collects **rainwater** → he mixes the honey and rainwater → and drinks it — then by the permission of Allah ﷻ, he will find **cure (*shifā*)** from illness."*
+
+**The Sheikh notes:** This chain only works if the mahr was genuinely paid first. The wife must return it willingly. The blessing comes from the lawful (ḥalāl) nature of the money — it was the wife's property, given back freely. Without paying the mahr, there is nothing to mix: *"Even the rain will fall but you won't get the honey."*
+
+---
+
+## 3.6 — Minimum and Maximum Amount of Mahr
+
+### Minimum (Aqall al-Mahr):
+
+> **Hadīth:** *"Lā Mahara Aqalla min 'Ashrati Darāhim"*
+> **"The minimum mahr is 10 dirhams."**
+
+| Coin Type | Era | Material |
+|-----------|-----|----------|
+| **Dirham (دِرْہَم)** | Prophet's ﷺ era | Silver coin |
+| **Dīnār (دِیْنَار)** | Prophet's ﷺ era | Gold coin |
+
+Minimum mahr = **10 silver dirhams** (a specific weight of silver)
+
+### Maximum:
+**There is no upper limit.** A man may set whatever amount he chooses. However:
+
+> **Hadīth:** *"The best mahr is that which can be easily paid."*
+
+**Sharī'ah guidance:** Setting an excessively high mahr that the husband cannot realistically pay is discouraged. The purpose of mahr is to be an actual financial right for the wife — not an impossible figure that never gets paid. The mahr should be an amount the husband genuinely intends and is able to fulfill.
+
+---
+
+## 3.7 — Three Types of Mahr
+
+### Type 1 — مَهرِ مُعَجَّل (Mahr-e-Mu'ajjal) — PROMPT / Advance Mahr
+
+- **Root:** From *ta'jīl (تعجیل)* — urgency, promptness
+- **Definition:** Mahr agreed to be paid **before consummation** (before the wife is sent to the husband's home — *rukhsatī*)
+- **Common practice:** This is the mahr paid at the time of *rukhsatī* — it must be delivered before the marriage is consummated
+- **Identification:** Mu'ajjal (مُعَجَّل) — the letters Mīm, 'Ain, Jīm, Lām — pronounced "Mu-AJ-jal"
+
+---
+
+### Type 2 — مَهرِ مُؤَجَّل (Mahr-e-Mu'ajjal) — DEFERRED Mahr
+
+- **Root:** From *ta'jīl (تأجیل)* — deferment, postponement
+- **Note on spelling:** Written with **Wāw (و)** after Mīm — مُؤَجَّل — with a small hamzah on the wāw
+- **Definition:** Mahr agreed to be paid at a **future date** or upon a specific event — commonly upon divorce or death of the husband
+- **Purpose:** The deferred mahr serves as a financial security for the wife — it ensures she has resources if the marriage ends
+- **Also called:** Mahr-e-Ghair-Mu'ajjal in some regions
+
+---
+
+### Type 3 — مَهرِ مِثل (Mahr-e-Mithl) — EQUIVALENT Mahr
+
+- **Definition:** When NO specific mahr amount was fixed at the time of nikāḥ
+- **How determined:** A Qāzī/judge looks at women of **similar status** to the bride — her sisters, paternal aunts (Phupis), cousins — women of similar:
+  - Family background (*nasab*)
+  - Age (*umr*)
+  - Education (*ta'līm*)
+  - Beauty/appearance (*ḥusn*)
+  - Social standing
+- The mahr that such comparable women received in their marriages is used as the **benchmark** for the Mahr-e-Mithl
+
+---
+
+## 3.8 — Practical Problems at the Time of Nikāḥ
+
+The Sheikh observes a widespread and serious problem:
+
+> *"At the time of nikāḥ, when the Qāzī asks about the mahr, the families say: 'Niṣf Mu'ajjal, Niṣf Ghair-Mu'ajjal' — but if you ask them what these terms mean, they don't know! Mu'ajjal — they don't know what it means. Ghair-Mu'ajjal — they don't know that either. And afterward, husband and wife fight about the mahr for years because no one knows what was agreed upon."*
+
+**The Qāzī's responsibility:** A Qāzī who fills in the form without properly explaining and fixing the amount is not fulfilling his duty. He takes his fee and leaves — the couple is left to quarrel.
+
+**What should happen instead:**
+1. The families must know the terms before the nikāḥ
+2. The amount must be **clearly specified in numbers** — not just a category name
+3. It must be clearly stated: how much is Mu'ajjal (advance), how much is Mu'ajjal (deferred), and when the deferred portion is due
+4. Both parties must fully understand and agree
+
+---
+
+## 3.9 — Reference Mahrs: The Prophet's ﷺ Practice
+
+### Mahr-e-Nabawi (The Prophet's ﷺ Mahr for His Wives):
+
+> The Prophet ﷺ set the mahr for his blessed wives at **500 Dirhams** (silver).
+
+**Modern silver equivalents (calculated by Sheikh based on 26 January 2016 silver prices as a reference):**
+
+| Measurement | Value |
+|-------------|-------|
+| Dirhams | 500 |
+| Equivalent in Tola (silver weight) | 131¼ Tola (131.25) |
+| Equivalent in Grams | 1,531 grams |
+| PKR value at that date | Approx. ₹83,906 |
+
+*(Note: Silver prices fluctuate constantly — these figures are from a specific historical reference date provided by the Sheikh. Always recalculate based on current silver market rates.)*
+
+---
+
+### Mahr-e-Fatimi (The Mahr of Hazrat Fāṭima al-Zahrā رضی اللہ عنہا):
+
+This is the mahr that **Hazrat 'Alī (كَرَّمَ اللَّهُ وَجْهَهُ الْكَرِيم)** owed to the **Queen of Paradise, Hazrat Fāṭima al-Zahrā (رضی اللہ عنہا)**, daughter of the Prophet ﷺ:
+
+> **400 Misqāl of Silver**
+
+| Measurement | Value |
+|-------------|-------|
+| Misqāl | 400 |
+| Equivalent in Tola | 150 Tola |
+| Equivalent in Grams | 1,749.75 grams |
+| PKR value (reference date Jan 2016) | Approx. ₹95,986 |
+
+*(Again: recalculate using current silver prices for today's monetary value.)*
+
+> *"If someone wishes to set their mahr at Mahr-e-Fātimi — this is a blessed practice. Set it clearly in terms of the equivalent silver weight so the actual cash amount is unambiguous. InshāAllāh, there is immense virtue and barakat (blessing) in honouring the memory of Sayyidah Fāṭima رضی اللہ عنہا through this."*
+
+---
+
+---
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# TOPIC 4 — مَدَنِی قَاعِدَہ
+# Madani Qa'idah — Quranic Recitation Basics
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*This portion is from the daily Madani Qa'idah session on Madani Channel, which runs alongside the Farz Uloom Course.*
+
+---
+
+## 4.1 — Opening Dua for Study
+
+Before beginning any Islamic lesson or reading a religious book, the following dua is recommended:
+
+> **اَللّٰهُمَّ عَرِّفْنَا رَحْمَتَكَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، اَللّٰهُمَّ عَلِّمْنَا حِكْمَتَكَ وَأَلْهِمْنَا رَحْمَتَكَ**
+
+**Virtue:** Whoever recites this dua before studying a religious text — by Allah's ﷻ grace, whatever is studied will be **retained in memory** (*yād rahe ga*).
+
+**Practical instruction:** Repeat it once or twice before beginning — the act of saying it out loud also sets the mind's focus for learning.
+
+---
+
+## 4.2 — Lesson 3: Harakat — The Foundational Vowel Signs
+
+**Subject:** *Harakat ki Takhti* — The Board/Lesson of Vowel Signs
+
+This is **Lesson Number 3** of the Madani Qa'idah.
+
+---
+
+### What Are Harakat?
+
+| Term | Meaning |
+|------|---------|
+| **حَرَکَت** (Harakat — singular) | One vowel sign placed on a letter |
+| **حَرَکَات** (Harakat — plural) | The collective term for the three vowel signs |
+
+> *"When there is one vowel sign, it is called a Harakat. When all three come together as a group, they are called Harakat (جمع)."*
+
+---
+
+### The Three Harakat
+
+| Harakat | Arabic Name | Urdu Name | Sound | Position on Letter |
+|---------|-------------|-----------|-------|-------------------|
+| **ـَ** | Fatḥah (فَتْحَة) | زَبَر (Zabar) | **"A"** sound (open) | ABOVE the letter |
+| **ـِ** | Kasrah (كَسْرَة) | زِیر (Zer) | **"I"** sound (dropped) | BELOW the letter |
+| **ـُ** | Ḍammah (ضَمَّة) | پیش (Pesh) | **"U"** sound (rounded) | ABOVE the letter |
+
+> *Memorization: "Zabar is above, Zer is below, Pesh is above."*
+
+---
+
+## 4.3 — Rules of Correct Pronunciation (اَدَائِیگِی)
+
+This is the core of Lesson 3 — how each harakat must be **physically pronounced** using the mouth correctly.
+
+---
+
+### Rule 1 — Zabar (زَبَر) / Fatḥah:
+
+> **"Pronounced by opening the mouth and voice WIDELY."**
+
+**Correct pronunciation:** The mouth opens — the jaw drops naturally — the sound comes out open and clear: **"اَ"** (like the "a" in "father")
+
+**Example in practice:**
+- **ء + زبر = اَ** (Hamza + Zabar = "A")
+- Correct: **اَ** (open "A" — *Ma'rūf*)
+- Incorrect: **اے** (the "ae/eh" sound — this is *Majhūl*)
+
+**Identifying the error (*Majhūl*):** If the vowel sounds like "ae" (as in "gate") instead of "a" (as in "father"), the Zabar has become Majhūl — a significant recitation error.
+
+---
+
+### Rule 2 — Zer (زِیر) / Kasrah:
+
+> **"Pronounced by DROPPING/LOWERING the voice."**
+
+**Correct pronunciation:** The voice lowers — the sound goes down toward the front teeth: **"اِ"** (like the "i" in "bit" or "ee" in "feet")
+
+**Example in practice:**
+- **ء + زیر = اِ** (Hamza + Zer = "I")
+- Correct: **اِ** (clean "I" or "EE" — the voice goes down)
+- Incorrect: **اے** (the "e" sound — this spreads the voice and becomes Majhūl)
+
+**Key warning:** The difference between **اِ** (correct "I") and **اے** (incorrect "ae/e") is subtle but very significant. If the voice spreads horizontally instead of going down, the sound becomes "ae" — a Majhūl error.
+
+---
+
+### Rule 3 — Pesh (پیش) / Ḍammah:
+
+> **"Pronounced by making the LIPS ROUND."**
+
+**Correct pronunciation:** The lips must be fully, completely rounded — like pursing them in a small circle: **"اُ"** (like the "u" in "put" or "oo" in "moon")
+
+**Example in practice:**
+- **ء + پیش = اُ** (Hamza + Pesh = "U")
+- Correct: **اُ** (rounded lips → clean "U" sound)
+- Incorrect: **او** (lips not fully rounded → becomes "O" sound — Majhūl)
+
+**Key warning:** The difference between **اُ** (correct "U") and **او** (incorrect "O") is entirely in the **roundness of the lips**:
+- When lips form a perfect small circle → **اُ** ("U" — correct)
+- When lips are partially rounded → **او** ("O" — Majhūl, incorrect)
+
+**Advice:** Practice in front of a mirror to visually check that your lips are forming a complete, full circle when pronouncing Pesh and Wāw (و). Both require the same full lip rounding.
+
+---
+
+## 4.4 — The Golden Rule of Quranic Recitation
+
+> **بَغَیْرِ کَھِیْنْچے، بَغَیْرِ جَھَٹْکَا دِئیے، مَعرُوف پَڑھیں**
+>
+> **"Without elongating (pulling), without jerking — read in the Ma'rūf (correct Arab) manner."**
+
+This single rule governs all harakat pronunciation.
+
+---
+
+### Understanding the Three Errors:
+
+| Error Type | Arabic/Urdu | Description | Example |
+|------------|-------------|-------------|---------|
+| **Elongating (Khīnchnā)** | کھینچنا | Stretching the vowel too long | اَ → آ (Zabar stretched into Maddah) |
+| **Jerking (Jhaṭkā)** | جھٹکا | Sharply cutting/forcing the sound | اَ! (harsh stop/explosion) |
+| **Majhūl** | مَجہُول | The vowel becomes a different, impure sound | اَ → اے, اِ → اے, اُ → او |
+
+### What is Ma'rūf (مَعرُوف)?
+
+**Ma'rūf** literally means "known, standard, proper." In Tajweed, it refers to:
+- The standard, correct pronunciation used by Arab speakers of classical Arabic
+- Reading according to Tajweed rules
+- Pronouncing in the way the Quran was revealed and transmitted
+
+**Majhūl (مَجہُول)** is the opposite — literally "unknown, unclear" — a vague, mixed sound that is neither clearly one thing nor another.
+
+> *"Our common pronunciation problem: we read اَ as اے, we read اِ as اے, we read اُ as او. This is Majhūl — unclear pronunciation that distorts the words of the Quran."*
+
+---
+
+### Why This Rule Is Called the "Foundation" (Bunyād):
+
+> *"This is the very foundation (بُنْیَاد) of Quranic recitation. If a mistake becomes a habit here — at the very beginning, with harakat — it carries through the entire Madani Qa'idah and then into the entire Quran. Because the foundation itself is weak, every word built on it is flawed."*
+
+**Comparison:** Just as Tanwīn (double vowels — نُنَّوین) is built directly on harakat:
+- Double Zabar (ـً) = **اَن** ("an")
+- Double Zer (ـٍ) = **اِن** ("in")
+- Double Pesh (ـٌ) = **اُن** ("un")
+
+If harakat is pronounced incorrectly, tanwīn will be incorrect too. Everything flows from the base.
+
+---
+
+## 4.5 — Special Rules for Specific Letters
+
+### Rule for Alif (اَلِف):
+
+> **If any harakat (vowel sign) comes upon an Alif, it is no longer read as "Alif" — it becomes a Hamzah (ء).**
+
+**Alif + any Harakat = Hamzah, not Alif**
+
+**Why:** Pure Alif has no inherent sound of its own — it only carries a sound when it has a harakat, and in that case, it functions as Hamzah.
+
+**Example:** The letter ا (Alif) with Zabar above is not read as "A-lif-Zabar" but as "Ham-za-Zabar = اَ"
+
+---
+
+### Rule for Rā (ر):
+
+> **If Zabar (ـَ) or Pesh (ـُ) appears on Rā → Read Rā "Pur/Heavy/Thick (پُر)"**
+> **If Zer (ـِ) appears under Rā → Read Rā "Bareek/Light/Thin (باریک)"**
+
+| Harakat on Rā | Pronunciation |
+|---------------|---------------|
+| Zabar (ـَ) | Rā is **thick/heavy (تَفْخِيم/پُر)** |
+| Pesh (ـُ) | Rā is **thick/heavy (تَفْخِيم/پُر)** |
+| Zer (ـِ) | Rā is **thin/light (تَرْقِيق/بَارِيک)** |
+
+---
+
+## 4.6 — Letter-by-Letter Practice Examples
+
+The lesson systematically practices each letter with all three harakat. The pattern is always:
 
 **[Letter] + Zabar → [Letter] + Zer → [Letter] + Pesh**
 
-Examples practiced:
+### Hamzah (ء):
+- ء + Zabar = **اَ** ("A" — open mouth)
+- ء + Zer = **اِ** ("I" — lower voice)
+- ء + Pesh = **اُ** ("U" — round lips)
 
-| Letter | + Zabar | + Zer | + Pesh |
-|--------|---------|-------|--------|
-| ء (Hamza) | **اَ** | **اِ** | **اُ** |
-| ب (Ba) | **بَ** | **بِ** | **بُ** |
-| ت (Ta) | **تَ** | **تِ** | **تُ** |
-| س (Sa) | **سَ** | **سِ** | **سُ** |
-| ج (Jeem) | **جَ** | **جِ** | **جُ** |
-| ح (Ha) | **حَ** | **حِ** | **حُ** |
-| خ (Kha) | **خَ** | **خِ** | **خُ** |
+**Special note on Hamzah:** Hamzah is a letter of **Taḥqīq (تَحْقِيق)** — it must be pronounced with firmness and clarity. It is NOT a soft sound. The hardness of the Hamzah is part of its correct pronunciation. Example in Quran — Surah Al-Mulk: **الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ** — Hamzah in *khalaqa* is firm and clear.
 
-**Key observation on Hamza (ء):**
-- Hamza is a letter of **Tahqeeq** — it must be pronounced clearly and firmly
-- Do not soften it
-- Do not jerk it
-- Do not elongate it
-- Example of Tahqeeq in the Quran: In Surah Al-Mulk — **الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ** — the Hamza is firm and clear
+However: be firm **without jerking** and firm **without elongating**. The firmness is in the clarity of the sound, not in force or aggression.
 
-**Key observation on pronunciation of letters with Pesh:**
-- The lips must be **fully rounded** for Pesh and for the letter Waw (و)
-- If lips are not fully rounded → "O" sound (Majhool) instead of "U" sound (Ma'roof)
-- Practice in front of a mirror to check lip roundness
+### Bā (ب):
+- ب + Zabar = **بَ** ("Ba")
+- ب + Zer = **بِ** ("Bi")
+- ب + Pesh = **بُ** ("Bu")
+
+**Common error:** Students often jerk the last one — *"بُ!"* instead of *"بُ"*. The sound should be smooth and normal in energy.
+
+### Tā (ت):
+- ت + Zabar = **تَ** ("Ta")
+- ت + Zer = **تِ** ("Ti")
+- ت + Pesh = **تُ** ("Tu")
+
+**Common error on Pesh:** Students correctly say "Ta" and "Ti" but then lose control on "Tu" — often stretching it to "Toooo" because their mind is already moving ahead. **Keep full attention on each letter — do not think ahead.**
+
+### Sīn (س):
+- س + Zabar = **سَ** ("Sa")
+- س + Zer = **سِ** ("Si")
+- س + Pesh = **سُ** ("Su")
+
+**Observation:** When saying "Su," watch how the tongue tip touches the inner edge of the upper teeth (Sīn's *makhraj*/point of articulation), then as the lips immediately round for Pesh, the tongue returns. The movement — touch, then lip-round — is very fast and must be practiced.
+
+### Jīm (ج):
+- ج + Zabar = **جَ** ("Ja")
+- ج + Zer = **جِ** ("Ji")
+- ج + Pesh = **جُ** ("Ju")
+
+### Ḥā (ح):
+- ح + Zabar = **حَ** ("Ha" — from mid-throat)
+- ح + Zer = **حِ** ("Hi")
+- ح + Pesh = **حُ** ("Hu")
+
+**Note on Ḥā:** The *makhraj* (articulation point) of Ḥā is **wasaṭ al-ḥalq** — the middle of the throat. First, the letter sound comes from the throat, then the harakat sounds from the mouth. The sequence is: throat sound → then vowel.
+
+### Khā (خ):
+- خ + Zabar = **خَ** ("Kha")
+- خ + Zer = **خِ** ("Khi")
+- خ + Pesh = **خُ** ("Khu")
+
+---
+
+## 4.7 — The Gravity of Incorrect Recitation
+
+The Sheikh makes a profound point about why all this careful attention matters:
+
+> *"When we recite Surah Al-Fātiḥah in every rak'ah of Ṣalāh — مَالِكِ يَوْمِ الدِّينِ — if the Mīm has the wrong harakat, if the vowel is Majhūl, the entire meaning of the word can change. We have perhaps been making this error our entire lives without realizing it. And we do this in every rak'ah of every prayer."*
+
+> *"Today, Alḥamdulillāh, we have recited just three verses of Surah Al-Fātiḥah [with correct pronunciation]. If we are alive tomorrow, inshāAllāh, we will continue advancing in our lesson."*
+
+**The goal of Madani Qa'idah training:**
+
+> *"The goal is to make your tongue habitually correct (مُحتَاط — cautious/careful). Through repeated correct practice, correct pronunciation becomes automatic. When you read the Quran, you will not make errors — or if you start to make one, you will notice and self-correct. That is what it means to be moutas (careful) in recitation."*
+
+**The process:**
+1. **Learn** the correct sound
+2. **Practice** it slowly and carefully
+3. **Repeat** until the tongue becomes accustomed
+4. **Eventually** — correct pronunciation happens naturally, without effort
+
+> *"One day will come when correct Quranic recitation flows naturally from your mouth — you will recite without errors, and if an error begins, you will catch it immediately. The tongue's habituation (عادت) to correct pronunciation is itself a part of the science of Tajweed."*
 
 ---
 
-### 🎯 Core Principle: Why Correct Pronunciation Matters
+---
 
-> *When a person practices Quran recitation carelessly — like reading in a مَجہُول (Majhool/incorrect) manner — mistakes in Surah Al-Fatiha can change the meaning of the verse. For example:*  
-> **مَالِكِ يَوْمِ الدِّينِ** — "Maa-liki" must have correct Zabar on the Meem and Madda after it.  
-> If read incorrectly, the meaning can change — this is a grave matter in worship.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# MASTER REFERENCE: KEY TERMS GLOSSARY
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-> *The goal of this Madani Qa'idah training is to make the tongue habitually correct (ma'roof), so that when reading the Quran, errors are automatically avoided or immediately noticed and corrected.*
+| Term | Meaning |
+|------|---------|
+| **نِکَاح (Nikāḥ)** | Islamic marriage |
+| **مُحَرَّمَات (Muharramāt)** | Women forbidden in marriage |
+| **نَسَب (Nasab)** | Blood lineage, genealogy |
+| **رَضَاعَت (Raza'at)** | Fosterage, milk nursing |
+| **مَهْر (Mahr)** | Obligatory marital gift |
+| **حَقِيقِي (Ḥaqīqī)** | Full/genuine (same father and mother) |
+| **عَلَّاتِي ('Allāti)** | Paternal half (same father, different mother) |
+| **أَخْيَافِي (Akhyāfi)** | Maternal half (same mother, different father) |
+| **صِلَہ رَحِمِی (Ṣilah Raḥmī)** | Maintaining family/kinship bonds |
+| **حِکمَت (Ḥikmah)** | Wisdom (the deeper reason behind a ruling) |
+| **عِدَّت ('Iddah)** | Waiting period after divorce or death of husband |
+| **أَهْلُ الْكِتَاب (Ahl al-Kitāb)** | People of the Book (Christians, Jews) |
+| **جَاهِلِيَّة (Jāhiliyyah)** | Pre-Islamic Age of Ignorance |
+| **رُجُوع (Rujū')** | Reconciliation (husband taking wife back during 'iddah) |
+| **حَرَكَة (Ḥarakah)** | A vowel sign |
+| **زَبَر (Zabar)** | Fatḥah — the "A" vowel sign |
+| **زِیر (Zer)** | Kasrah — the "I" vowel sign |
+| **پیش (Pesh)** | Ḍammah — the "U" vowel sign |
+| **مَعرُوف (Ma'rūf)** | Correct standard pronunciation |
+| **مَجهُول (Majhūl)** | Unclear/incorrect pronunciation |
+| **تَجوِید (Tajwīd)** | Science of correct Quranic recitation |
+| **مَخرَج (Makhraj)** | Articulation point of a letter |
+| **تَحقِیق (Taḥqīq)** | Firm, clear pronunciation (of Hamzah) |
+| **تَنوِین (Tanwīn)** | Double vowel signs (ـً, ـٍ, ـٌ) |
 
 ---
 
----
+## Closing Dua
 
-## 🤲 Closing Dua
-
-> **اَللَّهُمَّ ارْزُقْنَا تِلَاوَةَ الْقُرْآنِ عَلٰى الْوَجْهِ الصَّحِيح**  
-> *"O Allah, grant us all the ability to recite the Quran correctly."*  
-> **آمِيْن بِجَاهِ النَّبِيِّ الْأَمِيْن صَلَّى اللَّهُ تَعَالٰى عَلَيْهِ وَسَلَّم**
-
----
-
-> *May Allah grant us the tawfeeq (ability) to learn the rules of Shariah, pay the rights of our family, recite the Quran correctly, and act upon all that we have learned. Ameen.*
+> **اَللّٰهُمَّ ارْزُقْنَا تِلَاوَةَ الْقُرْآنِ عَلَى الْوَجْهِ الصَّحِيحِ، وَأَلِّفْ بَيْنَ قُلُوبِنَا وَبَارِكْ لَنَا فِي أَزْوَاجِنَا وَذُرِّيَّاتِنَا**
+>
+> *"O Allah, grant us the ability to recite the Quran correctly. Unite our hearts, and bless us in our spouses and our children."*
+>
+> **آمِیْن بِجَاهِ النَّبِیِّ الْأَمِیْن صَلَّى اللَّهُ تَعَالٰى عَلَيْهِ وَسَلَّم**
 
 ---
 
-**صَلُّوا عَلَى الْحَبِيب — صَلَّى اللَّهُ تَعَالٰى عَلٰى مُحَمَّد**
+> **صَلُّوا عَلَى الْحَبِيب — صَلَّى اللَّهُ تَعَالٰى عَلٰى مُحَمَّد ﷺ**
 
 ---
-*Notes compiled from: Farz Uloom Course — Sheikh's Lecture (Madani Channel)*  
-*Topics: Muharramaat an-Nikah | Hurmat-e-Raza'at | Masa'il-e-Mahr | Madani Qa'idah — Harakat*
+
+*Notes compiled from: Farz Uloom Course — Full Lecture Transcript (Madani Channel)*
+*Topics: Muharramāt an-Nikāḥ | Ḥurmat al-Raḍā'at | Masā'il al-Mahr | Madani Qa'idah — Ḥarakāt*
+*Language: Urdu (Hindi script) → Translated, structured and expanded into comprehensive English/bilingual notes*
