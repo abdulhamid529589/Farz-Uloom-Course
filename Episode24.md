@@ -1035,5 +1035,546 @@ Person joins Jamaat late (missed some Raka'at)
 
 ---
 
+---
+
+# PART 2 — Deeper Elaborations, Connections & Study Guide
+
+---
+
+## 20. Fiqh of Jamaat — Deeper Analysis
+
+### 20.1 The Wisdom Behind Jamaat Being Wajib
+
+The Prophet ﷺ emphasised Jamaat with great force. Several Ahadith highlight its importance:
+
+> *"The Salah of a person in Jamaat is 27 times superior to the Salah prayed alone."* (Bukhari, Muslim)
+
+The wisdom includes:
+- **Unity (Wahdah):** Muslims of a neighbourhood gather five times a day — bonds of brotherhood form naturally
+- **Discipline:** The Imam-Muqtadi structure teaches obedience, timing, and conformity
+- **Mutual accountability:** When a person is seen missing regularly, the community notices — this naturally encourages adherence
+- **Social welfare:** The mosque is a news hub — missing persons are noticed, the ill are visited, the needy are helped
+
+### 20.2 The Ruling on Making Jamaat Yourself (Jama'at Thaniyah)
+
+**Question:** If someone missed the main Jamaat of a Masjid-e-Mohalla, can he form a second Jamaat with others in the same mosque?
+
+**Answer:** Yes — but with conditions:
+
+| Situation | Ruling |
+|---|---|
+| Second Jamaat in a **Masjid-e-Mohalla** (with permanent Imam) | **Makrooh** — discouraged (but not Haram) |
+| Second Jamaat at a **Sarai/Station mosque** | **Permissible** — each group prays their own Jamaat |
+| Second Jamaat at **home or elsewhere** | **Permissible** |
+
+**Why is it Makrooh in the neighbourhood mosque?**
+- It may give the impression that the fixed Jamaat was invalid
+- It may discourage people from coming on time (thinking they can always do a "second round")
+- However: It is still far better than missing Jamaat entirely — the sin of abandoning Jamaat is much greater than the Karahah of a second one
+
+> **Practical advice from the lecture:** "If the main Jamaat has passed, go to the mosque, form a second Jamaat — do not just pray alone at home. This avoids the greater sin of leaving Jamaat altogether."
+
+### 20.3 The Ankle Rule — Why Such Precision?
+
+The ruling about the **ankle (Takhna)** being the reference point (not the shoulder, chest, or toes) has practical wisdom:
+
+- **Ankles are consistent** — everyone has two ankles at the same position relative to their body regardless of height
+- **Feet vary** — taller people have longer feet; basing alignment on toes would be impractical
+- **The ruling is universal** — a child and a tall adult can pray side by side: the child's ankle behind the adult's ankle = valid formation
+
+### 20.4 The Principle: "Shariah's Command vs. Man's Push"
+
+This principle from the lecture has broad application in Fiqh:
+
+> **If you move in Salah because Shariah commands it = Prayer valid.**
+> **If you move in Salah because a person forced you = Prayer invalid.**
+
+This is why **knowledge of Fiqh** in Salah is so important. The same physical action (stepping back) can be valid or invalid depending entirely on the **intention and understanding** behind it.
+
+**Applied examples:**
+
+| Situation | Valid? |
+|---|---|
+| Step back because you know the row needs to be formed (Shar'i knowledge) | ✅ Valid |
+| Step back because someone dragged you back without you understanding why | ❌ Invalid |
+| Move forward to fill a gap because you know it is Wajib | ✅ Valid |
+| Move forward because the crowd pushed you | ❌ Invalid |
+
+### 20.5 The Faseel (Gap) Between the Imam and Muqtadi
+
+**What breaks Iqtida in a mosque?**
+
+Inside a mosque, only an **obstructing wall or barrier** between the Imam and Muqtadi can break Iqtida — not distance alone. If there is no barrier, Iqtida remains valid anywhere inside the mosque.
+
+**What about multiple floors?**
+- If a mosque has multiple floors (e.g., basement + ground floor) and Ittisal-e-Sufoof exists (rows connect via stairs or the rows themselves are connected):
+  - Iqtida is generally valid
+  - Scholars have detailed rulings on specific configurations — refer to Bahar-e-Shariat or a qualified scholar for specific scenarios
+
+---
+
+## 21. Witr — Extended Notes
+
+### 21.1 The Famous Dua-e-Qunoot — Full Text and Meaning
+
+The standard Dua-e-Qunoot taught in the Hanafi school:
+
+> اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِي عَلَيْكَ الْخَيْرَ كُلَّهُ وَنَشْكُرُكَ وَلَا نَكْفُرُكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ
+> اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ وَنَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحَقٌ
+
+**Translation:**
+
+> *"O Allah! We seek Your help, we seek Your forgiveness, we believe in You, we rely on You, we praise You with all goodness, we thank You and we are not ungrateful to You, and we disown and abandon whoever disobeys You.*
+> *O Allah! You alone we worship, for You we pray and prostrate, towards You we strive and hasten, we hope for Your mercy and we fear Your punishment. Indeed Your punishment overtakes the disbelievers."*
+
+**Why the Sheikh recommends memorising the meaning:**
+> *"If you reflect on the meaning, you would not want to recite anything else. It contains seeking help, seeking forgiveness, declaration of faith, reliance on Allah, praise, gratitude, disavowal of sin — all in a few lines."*
+
+### 21.2 Witr in Ramadan vs. Outside Ramadan
+
+| Aspect | Outside Ramadan | In Ramadan |
+|---|---|---|
+| **Witr timing** | After Isha, before Fajr | After Tarawih, before Fajr |
+| **Status** | Wajib | Wajib (same) |
+| **In Jamaat?** | Prayed individually (usually) | Prayed in Jamaat after Tarawih (Sunnah of Ramadan) |
+| **Qunoot** | Recited silently (Sunnah of non-Ramadan) | Imam recites aloud in Ramadan (second half) in many traditions |
+
+### 21.3 When Witr Qadha Becomes Necessary
+
+| Scenario | Ruling |
+|---|---|
+| Slept and missed Witr | Qadha Wajib (no sin — sleeping is an excuse) |
+| Forgot Witr | Qadha Wajib (no sin — forgetting is an excuse) |
+| Deliberately skipped without excuse | Qadha Wajib + Sinful + Tawbah Wajib |
+| Missed multiple Witr over several days | Each Witr must be made up individually |
+
+### 21.4 The Farz vs. Wajib Principle — Universally Applicable
+
+The principle illustrated in the Qunoot discussion applies throughout Salah Fiqh:
+
+> **Farz > Wajib**
+> You cannot abandon a Farz to fulfil a Wajib.
+> You cannot return from a Farz to perform a Wajib.
+
+| Farz elements of Salah | Wajib elements of Salah |
+|---|---|
+| Takbeer-e-Tahreema | All Wajibs of Salah (Qunoot, first Qa'dah, etc.) |
+| Qiyaam (standing) | Reciting Surah after Fatiha |
+| Qira'ah (recitation — minimum) | Reciting Fatiha specifically |
+| Ruku | Qunoot in Witr |
+| Sajdah | First sitting (Qa'dah Ula) |
+| Qa'dah Akhira | Saying Salaam with tongue |
+| Khurooj bi-Suni'hi (exiting prayer) | — |
+
+> **Rule:** If a Wajib is missed accidentally → Sajdah-e-Sahw corrects it.
+> If a Farz is missed → Prayer is invalid; must be repeated.
+
+---
+
+## 22. Madani Qa'idah — Tashdeed: The Complete Picture
+
+### 22.1 What Tashdeed Means — The Core Concept
+
+**Tashdeed (شدّة)** = The doubling mark placed over a letter.
+
+It indicates the letter occurs **twice**:
+1. **First occurrence:** Sakin (no vowel — the letter is "held")
+2. **Second occurrence:** Has the vowel (Zabar, Zer, or Pesh)
+
+**Visual breakdown:**
+
+```
+بَّ  (Ba with Tashdeed + Zabar)
+   = بْ + بَ
+   = Ba-Sakin + Ba-Zabar
+   = "Ab-ba" (hold the first Ba, release with the second)
+```
+
+**The Qalqalah rule with Tashdeed:**
+When a Qalqalah letter (ق ط ب ج د) has Tashdeed, the **second (voweled)** occurrence gets the Qalqalah — not the first (Sakin) one.
+
+### 22.2 Ghunnah with Tashdeed — When and How
+
+**Rule:** Meem (م) and Noon (ن) with Tashdeed **always** carry Ghunnah.
+
+**How Ghunnah is produced:**
+- The nasal cavity (Khayshoom) resonates
+- The mouth is **closed** for Meem Tashdeed
+- The tongue tip touches the upper gum-line for Noon Tashdeed
+- Duration: **One Alif count** (approx. 2 beats)
+
+**Common error:**
+Students either:
+- Skip the Ghunnah entirely (rushing)
+- Make the Ghunnah too long (exaggerating)
+
+**Practice:**
+> أَمَّ — إِمَّ — أُمَّ (hold the nasal resonance for exactly one Alif, then release)
+
+### 22.3 Letters with Tashdeed — Full Classification Table
+
+| Letter | Category | With Tashdeed — Key Rule |
+|---|---|---|
+| ب Ba | Qalqalah | Qalqalah on 2nd (voweled) Ba |
+| ج Jeem | Qalqalah | Qalqalah on 2nd Jeem |
+| د Dal | Qalqalah | Qalqalah on 2nd Dal |
+| ط Taa | Qalqalah + Heavy | Qalqalah on 2nd Taa; keep heavy |
+| ق Qaaf | Qalqalah + Heavy | Qalqalah on 2nd Qaaf; keep heavy |
+| م Meem | Ghunnah letter | Ghunnah always; lips close for 1st |
+| ن Noon | Ghunnah letter | Ghunnah always; tongue to upper gum |
+| و Waaw | Lips must round | Round fully on both; do not rush |
+| ي Ya | Lahne Jali if softened | MUST fully double; softening is Haram |
+| ر Ra | Heavy letter | Keep heavy on both; no trill |
+| ف Fa | Breath sound | Breath friction must be audible |
+| ض Daad | Side of tongue + Heavy | Sifat-e-Itat — jam and hold |
+| خ Kha | Throat — heavy | Keep in throat; do not replace with Qaaf |
+| ع Ain | Throat — continuous | Sound must FLOW; never stop it |
+
+### 22.4 Lahne Jali vs. Lahne Khafi — The Two Error Levels
+
+| Level | Arabic | Meaning | Ruling |
+|---|---|---|---|
+| **Lahne Jali** | لحن جلی | Grave/major error — changes meaning or distorts a letter so severely it becomes another letter | **Haram** to commit deliberately; invalidates prayer if meaning changes |
+| **Lahne Khafi** | لحن خفی | Subtle/minor error — slight imprecision in a letter's quality but doesn't change it into another | Disliked (*Makrooh*); prayer valid but imperfect |
+
+**Examples of Lahne Jali:**
+- Softening Ya Tashdeed (إِيَّاكَ → "Iyaka") — changes the word's weight/meaning
+- Replacing ض (Daad) with د (Dal) — entirely different letter
+- Replacing ح (Haa) with هـ (Ha) — different letter
+- Replacing ع (Ain) with ء (Hamza) — different letter
+- Not completing Tashdeed on any letter — the word becomes a different word
+
+**Examples of Lahne Khafi:**
+- Ra is slightly less heavy than ideal
+- Ghunnah is slightly shorter than one Alif
+- Makhraj is approximately correct but not perfectly precise
+
+### 22.5 The Two Key Practice Boards (Takhti)
+
+The Sheikh highlighted two Takhtis as the most valuable for letter correction:
+
+| Takhti | Focus | Best Used For |
+|---|---|---|
+| **Takhti 11** | Hamza and Ain with vowels (Zabar, Zer, Pesh) | Ain vs. Hamza distinction; throat letters |
+| **Takhti 13** | All letters with Tashdeed + Words with Tashdeed | Tashdeed pronunciation; Ghunnah; Qalqalah with Tashdeed |
+
+> **Sheikh's advice:** *"If you want to improve any letter, Takhti 11 and Takhti 13 are the best 'wazifah' (practice routine) for it. Repeat them many times. By the blessing of repetition, the letters will correct themselves InshaAllah."*
+
+---
+
+## 23. Surah Al-Ma'un — Full Text, Meaning and Tafseer Notes
+
+### 23.1 Introduction to the Surah
+
+| Detail | Information |
+|---|---|
+| **Name** | Al-Ma'un (الماعون) — "Small Kindnesses" or "Acts of Assistance" |
+| **Number** | 107th Surah |
+| **Revelation** | Makki (revealed in Makkah) |
+| **Ayaat** | 7 |
+| **Theme** | The hypocrite who denies the Day of Judgement in his actions — through neglect of orphans, the poor, Salah, and helping others |
+
+### 23.2 Full Text with Word-by-Word Notes
+
+**بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ**
+
+---
+
+**Ayah 1:**
+> أَرَأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ
+
+*"Have you seen the one who denies the Day of Recompense?"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| أَرَأَيْتَ | A-ra-ay-ta | "Have you seen/considered?" — Ra heavy |
+| الَّذِي | Al-lazee | "The one who" — Lam with Tashdeed |
+| يُكَذِّبُ | Yu-kaz-zi-bu | "Denies/rejects" — Zal with Tashdeed (Zal is light) |
+| بِالدِّينِ | Bid-dee-ni | "The Day of Recompense/Religion" — Dal with Tashdeed |
+
+---
+
+**Ayah 2:**
+> فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ
+
+*"So that is the one who pushes away the orphan"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| فَذَٰلِكَ | Fa-zaa-li-ka | "So that is the one" — Zal (light) |
+| يَدُعُّ | Ya-du-'-u | "Pushes/repels" — Ain with Tashdeed; must FLOW, not stop |
+| الْيَتِيمَ | Al-ya-tee-ma | "The orphan" |
+
+---
+
+**Ayah 3:**
+> وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ
+
+*"And does not encourage the feeding of the poor"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| يَحُضُّ | Ya-hud-du | "Encourage/urge" — Daad with Tashdeed; side of tongue, heavy |
+| عَلَىٰ | A-laa | "Upon/to" — Ain Zabar; must flow |
+| طَعَامِ | Ta-'aa-mi | "Food" — Taa heavy |
+| الْمِسْكِينِ | Al-mis-kee-ni | "The poor person" — Seen (light, whistle) |
+
+---
+
+**Ayah 4:**
+> فَوَيْلٌ لِّلْمُصَلِّينَ
+
+*"So woe to those who pray"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| فَوَيْلٌ | Fa-way-lun | "Woe!" — Waaw Ya Zabar = "way"; NOT "weel" |
+| لِّلْمُصَلِّينَ | Lil-mu-sal-lee-na | "To those who pray" — Saad (heavy) + Lam Tashdeed |
+
+> ⚠️ Note: "Woe to those who pray" — this refers to hypocrites whose prayer is void of sincerity, as described in Ayah 5.
+
+---
+
+**Ayah 5:**
+> الَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ
+
+*"Those who are heedless of their prayer"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| عَن | 'An | "From/about" — Ain Zabar; flow |
+| سَاهُونَ | Saa-hoo-na | "Heedless/neglectful" — Noon at end: pronounce clearly, NO Qalqalah |
+
+---
+
+**Ayah 6:**
+> الَّذِينَ هُمْ يُرَاءُونَ
+
+*"Those who make a show (of their deeds)"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| يُرَاءُونَ | Yu-raa-oo-na | "Show off/act for others to see" — Ra heavy + Hamza (stop) + Waaw (round) |
+| Noon at end | Naa | Pronounce clearly — NO Qalqalah |
+
+---
+
+**Ayah 7:**
+> وَيَمْنَعُونَ الْمَاعُونَ
+
+*"And withhold small acts of kindness"*
+
+| Word | Pronunciation Key | Meaning |
+|---|---|---|
+| وَيَمْنَعُونَ | Wa-yam-na-'oo-na | "And they withhold" — Ain Zabar; must flow |
+| الْمَاعُونَ | Al-maa-'oo-na | "Small kindnesses/necessities" — Ain Zabar; flow |
+
+---
+
+### 23.3 The Message of Surah Al-Ma'un — Lessons
+
+The Surah describes **three signs of one who truly denies the Day of Judgement** in their behaviour:
+
+**Sign 1 — Treatment of the Vulnerable:**
+- Pushes away the orphan
+- Does not encourage feeding the poor
+
+**Sign 2 — Heedlessness in Worship:**
+- Prays, but is **heedless (Saahoon)** about it
+  - Some scholars say: Heedless about *the time* of Salah — delays it until it almost expires
+  - Others say: Heedless about *the essence* of Salah — heart is absent, no Khushu'
+
+**Sign 3 — Riya (Showing Off):**
+- Prays **only to be seen** by people — no sincerity for Allah
+- This is Riya — one of the most spiritually dangerous diseases
+
+**Sign 4 — Withholding Al-Ma'un:**
+- Al-Ma'un = Small everyday items neighbours lend each other (a bucket, a pot, small tools)
+- Even in trivial matters, he is so stingy he refuses to help others
+
+> **The Surah's profound lesson:** Denial of the Akhirah is not just verbal — it is **behavioural**. How a person treats orphans, the poor, their own Salah, and their neighbours reveals their true faith in the Day of Judgement.
+
+---
+
+## 24. The Connection Between All Three Topics
+
+This lecture — Jamaat, Witr, and Quranic Recitation — are deeply connected:
+
+### The Chain of Ibadah
+
+```
+Correct Aqeedah (Lecture 1)
+         ↓
+Correct Salah — individually valid
+         ↓
+Correct Recitation (Madani Qa'idah)
+         ↓
+Correct Jamaat — socially fulfilled
+         ↓
+Witr — completing the night
+         ↓
+Full obedience to Allah ﷻ
+```
+
+### Surah Al-Ma'un's Warning Applies Here
+
+The Surah warns against:
+- Being **Saahoon** (heedless) in Salah → Study the Fiqh of Salah (this lecture) to pray correctly
+- **Riya** (showing off) → Understand that Jamaat is for Allah's pleasure, not social performance
+- **Withholding kindness** → The spirit of Jamaat is communal care — checking on neighbours
+
+---
+
+## 25. Daily Practice & Study Plan — Lecture 2
+
+### For Fiqh of Jamaat
+
+| Task | Frequency |
+|---|---|
+| Review the conditions of Jamaat (Section 2) | Weekly |
+| Memorise the valid excuses (Section 3) | Once — then review monthly |
+| Test yourself: "Am I standing correctly in the row?" | Every Salah |
+| Check: Ankle of Muqtadi behind Imam's ankle | Every Jamaat |
+| Fill gaps in rows immediately — do not leave spaces | Every Jamaat |
+
+### For Witr
+
+| Task | Frequency |
+|---|---|
+| Never miss Witr — if at risk of sleeping, pray before sleeping | Daily |
+| Memorise Dua-e-Qunoot with meaning | Priority — this week |
+| Read the meaning of Dua-e-Qunoot at least once | This sitting |
+| Make up any missed Witr (Qadha) | Immediately after discovery |
+
+### For Madani Qa'idah — Takhti 13
+
+| Task | Frequency |
+|---|---|
+| Read Takhti 11 (Ain practice) | Daily — 5 minutes |
+| Read Takhti 13 (Tashdeed practice) | Daily — 10 minutes |
+| Focus on: Ain, Daad, Ya Tashdeed | Every session |
+| Correct pronunciation in Salah (especially إِيَّاكَ in Fatiha) | Every Salah |
+
+### For Surah Al-Ma'un
+
+| Task | Frequency |
+|---|---|
+| Recite Surah Al-Ma'un with correct Makhraj | Daily in Salah |
+| Check: Ain in يَدُعُّ and الْمَاعُونَ flowing (not stopped) | Every recitation |
+| Check: Daad in يَحُضُّ — side of tongue | Every recitation |
+| Check: Noon at end of سَاهُونَ / يُرَاءُونَ — no Qalqalah | Every recitation |
+| Reflect on the meaning of Surah Al-Ma'un | Weekly |
+
+---
+
+## 26. Comprehensive Revision — All Topics
+
+### Section A — Jamaat Fiqh
+
+**Q1.** A 15-year-old shows no signs of puberty. Is Jamaat Wajib on him?
+> **A:** Yes. At 15, he is **legally declared Baaligh** (Shar'an Baaligh) even without physical signs. Jamaat is Wajib.
+
+---
+
+**Q2.** A person is ill and cannot walk to the mosque. He decides to come anyway. What happens?
+> **A:** He receives full reward — perhaps more than a healthy person. The illness only gives *permission* to miss Jamaat; it does not *prohibit* attendance.
+
+---
+
+**Q3.** Drizzle is falling. Can someone use this as an excuse to miss Jamaat?
+> **A:** No. Light drizzle (*boonda baandi*) is not a valid excuse. Only **heavy, pouring rain** that makes going out genuinely difficult qualifies.
+
+---
+
+**Q4.** A man owes money, can pay it, but wants to avoid his creditor. Can he skip Jamaat?
+> **A:** No — and he is **doubly sinful**: once for avoiding Jamaat without valid excuse, and once for unjustly delaying repayment. The hadith says: *"Delaying repayment by one who can pay is Zulm (injustice)."*
+
+---
+
+**Q5.** Three people are praying: Imam + 2 Muqtadis side by side. A fourth person arrives. What is the best action?
+> **A:** The **Imam steps forward** (most preferred) — allowing the two Muqtadis to remain and the new arrival to form a back row with one of them. Alternatively, both Muqtadis step back and the new arrival joins in the back row. The fourth person should NOT simply stand beside the existing three in one line — that is Makrooh and Mamnoo'.
+
+---
+
+**Q6.** You are praying in a mosque. You realise the front rows have space but you are in the back row. During prayer, can you walk forward to fill the gap?
+> **A:** Yes — if you do so **intending to follow the Shar'i command** of filling the gap (Ikmal-e-Saf). Moving with this intention does not break the prayer. In fact, there is a promise of forgiveness (Bakhsh) for filling gaps.
+
+---
+
+**Q7.** What makes a mosque a "Masjid-e-Kabeer" and what difference does it make?
+> **A:** A mosque in which 600,000 rows can be formed (like Masjid-e-Haram and Masjid-e-Aqsa). It is treated like an **open field (Maidan)** — Ittisal-e-Sufoof (connecting rows) is required for Iqtida; Ikmal-e-Saf is not required.
+
+---
+
+### Section B — Witr
+
+**Q8.** A person prays Witr but forgets Dua-e-Qunoot entirely and only remembers after Salaam. What should he do?
+> **A:** The Witr is complete. He missed a Wajib (Qunoot), so **Sajdah-e-Sahw was required** — but since he has already made Salaam, he should repeat the Witr prayer (some scholars say he may still perform Sajdah-e-Sahw before Salaam if he remembers quickly — but after Salaam, the safer option is to repeat).
+
+---
+
+**Q9.** Can a person recite Surah Al-Fatiha as his Dua-e-Qunoot?
+> **A:** Yes. Surah Al-Fatiha contains the meaning of du'a and thana — it is permissible to recite it as Qunoot.
+
+---
+
+**Q10.** Is "Allahu Akbar" before Qunoot (Takbeer-e-Qunoot) Farz, Wajib, or Sunnah?
+> **A:** The **Takbeer-e-Qunoot itself is Wajib**. The **raising of hands** for it is Sunnah. If the Takbeer is missed accidentally → Sajdah-e-Sahw. If missed deliberately → prayer must be repeated.
+
+---
+
+### Section C — Madani Qa'idah & Surah Al-Ma'un
+
+**Q11.** What is the difference between Ain (ع) and Hamza (ء) in terms of sound?
+> **A:** Ain produces a **continuous, flowing** throat vibration — the sound carries on. Hamza produces a **sudden stop** — the airflow is briefly cut. If the Ain sound stops immediately, it has become Hamza.
+
+---
+
+**Q12.** Why is softening Ya Tashdeed (like in إِيَّاكَ) considered Lahne Jali?
+> **A:** Because Tashdeed indicates a **doubled letter** — softening it means you are not pronouncing the letter correctly, effectively changing the word's weight and potentially its meaning. This is a grave error in recitation (Lahne Jali) — Haram to do deliberately.
+
+---
+
+**Q13.** In Surah Al-Ma'un, what are the two letters that must "flow" (not stop)?
+> **A:** The **Ain (ع)** in يَدُعُّ (Ayah 2) and الْمَاعُونَ (Ayah 7). Both have Ain which must vibrate continuously — if stopped, it becomes Hamza, which is Lahne Jali.
+
+---
+
+**Q14.** What is Al-Ma'un? What does withholding it indicate?
+> **A:** Al-Ma'un refers to **small everyday items** that neighbours lend each other — a pot, bucket, small tools, etc. Withholding even these trivial things indicates extreme stinginess and lack of care for community — a sign of one who does not truly believe in accountability on the Day of Judgement.
+
+---
+
+**Q15.** Is the Noon at the end of سَاهُونَ given Qalqalah?
+> **A:** No. Noon is **not** a Qalqalah letter. The five Qalqalah letters are: ق ط ب ج د. Noon (ن) must be pronounced clearly and cleanly — no bounce or echo.
+
+---
+
+## 27. Glossary Additions — Lecture 2 Part 2
+
+| Term | Arabic | Meaning |
+|---|---|---|
+| Jama'at Thaniyah | جماعت ثانیہ | Second Jamaat (formed after the main one has passed) |
+| Riya | ریا | Showing off in worship — doing deeds to be seen by people |
+| Saahoon | ساہون | Heedless/neglectful (from Surah Al-Ma'un) |
+| Lahne Jali | لحن جلی | Grave recitation error — Haram |
+| Lahne Khafi | لحن خفی | Subtle recitation error — Makrooh |
+| Sifat-e-Itat | صفت اطباق | Quality of "jamming" — the tongue seals and holds the air before releasing (in Daad, Taa, Saad, Zaa) |
+| Khayshoom | خیشوم | Nasal cavity — source of Ghunnah |
+| Mumayyiz | ممیز | Discerning child — knows right/wrong and how to pray |
+| Ikhtiyar | اختیار | One's own choice/volition |
+| Tayseer | تیسیر | Ease — Shariah's granting of leniency |
+| Wahdah | وحدت | Unity |
+| Ruju' | رجوع | Returning/going back |
+| Faseel | فاصل | Barrier/separator |
+| Saf | صف | Row (in Salah) |
+| Sufoof | صفوف | Rows (plural of Saf) |
+
+---
+
+> *"May Allah ﷻ grant us the ability to learn, practise and act upon what we have been taught. Ameen, Bi-Jaahi Nabiyyil Ameen ﷺ"*
+
+---
+
 *Notes compiled from Sheikh's lecture — Farz Uloom Series, Lecture 2*
 *Topics: Fiqh of Jamaat, Witr Salah, Madani Qa'idah Takhti 13, Surah Al-Ma'un*
