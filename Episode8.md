@@ -30,6 +30,11 @@
 23. [Dying on Friday or in Ramadan](#23-dying-on-friday-or-in-ramadan)
 24. [The Prophethood of Isa (Jesus) ﷺ in the Final Era](#24-the-prophethood-of-isa-jesus--in-the-final-era)
 25. [Quranic Recitation Lesson — Madani Qa'idah](#25-quranic-recitation-lesson--madani-qaidah)
+26. [Visiting Graves — Ruling and Wisdom](#26-visiting-graves--ruling-and-wisdom)
+27. [The Grave as a Hidden Dimension](#27-the-grave-as-a-hidden-dimension)
+28. [The Role of Sayyiduna Izra'il and the Miraj Ladder — Expanded](#28-the-role-of-sayyiduna-izrail-and-the-miraj-ladder--expanded)
+29. [Ghaus-e-Pak's Mureed and Dying Without Tawbah](#29-ghaus-e-paks-mureed-and-dying-without-tawbah)
+30. [The Prophethood of All Anbiya Remaining — Key Principle](#30-the-prophethood-of-all-anbiya-remaining--key-principle)
 
 ---
 
@@ -167,11 +172,13 @@ This is similar to how, in this life, when our hand is struck, the soul feels th
 **Hadith from Sayyida ʿAisha al-Siddiqah (رضي الله عنها):**
 > The Prophet ﷺ said: *"There is no man who visits the grave of his Muslim brother and sits beside it, except that the deceased feels his companionship (uns) and responds to his greeting — until the visitor stands to leave."*
 
-**Another Hadith:**
-> *"If a person passes by the grave of someone he knew in this life and greets him with salaam, the deceased recognizes him and returns the greeting."*
-> *"And if a person greets a grave of someone he did not know, the deceased still returns the greeting."*
+**Hadith narrated by Abu Hurayra (رضي الله عنه):**
+> The Prophet ﷺ said: *"When a person passes by the grave of someone he knew in this life and greets him with salaam, the deceased recognizes him and returns the greeting."*
+> *"And when a person passes by the grave of someone he did NOT know in this life and greets him, the deceased still returns the greeting."*
 
-This demonstrates that the awareness of the deceased is not terminated by burial. The deceased **hears, recognizes, and responds** — though ordinary humans and jinn cannot perceive this.
+This demonstrates that the awareness of the deceased is not terminated by burial. The deceased **hears, recognizes, and responds** — though ordinary humans and jinn cannot perceive this response.
+
+**Implication drawn by the scholars:** If even an ordinary deceased person — one who was neither a Prophet nor a Wali — has this level of awareness and responsiveness, then the awareness and responsiveness of the **Awliya and Prophets** is immeasurably greater and more certain. Their ability to hear, recognize, and respond is established with far greater certainty than that of ordinary believers.
 
 **Key Hadith of Comfort:**
 > The Prophet ﷺ said: *"The deceased feels the greatest companionship (uns) from the person who loved them most in the worldly life."* When a beloved friend or relative visits, the deceased experiences joy knowing their loved one has come.
@@ -319,9 +326,20 @@ This verse describes **two levels of punishment** for Pharaoh's people:
 **Sayyida ʿAisha (رضي الله عنها)** narrated:
 > The Prophet ﷺ said: *"O people, seek refuge in Allah from the punishment of the grave — for the punishment of the grave is true (ḥaqq)."*
 
-**Hadith of the Two Graves:**
-> The Prophet ﷺ passed by two graves and said: *"These two are being punished — and not for something they considered major. One of them did not guard against urine splashes; the other used to spread malicious gossip (nameemah)."*
-> He then took a fresh palm branch, split it in two, placed a piece on each grave, and said: *"Perhaps their punishment will be lightened as long as these remain moist."*
+**Hadith of the Two Graves — A Critical Warning:**
+> The Prophet ﷺ passed by two graves and said: *"These two are being punished — and not for something they considered a major matter."*
+
+**What were their sins?**
+1. **First person:** Did not guard against urine splashes — he was careless about ritual purity (ṭahārah) during urination
+2. **Second person:** Used to spread malicious gossip (nammāmah) — going between people and carrying tales to cause enmity
+
+The Sheikh highlights this powerfully: *"These were not sins they would have considered difficult to avoid. They could have easily guarded themselves. Yet they were being punished in the grave for them."*
+
+This is a profound warning: **everyday sins we consider trivial or minor can be causes of grave punishment**.
+
+> The Prophet ﷺ then took a fresh green palm branch, split it into two pieces, placed one piece on each grave, and said: *"Perhaps their punishment will be lightened as long as these remain moist."*
+
+This is the basis in Islamic practice for the barakah of green plants near graves — green plants engage in the tasbih (glorification) of Allah, which may serve as a source of mercy for the deceased.
 
 ### Reward of the Grave (Taʿnīm al-Qabr)
 Just as punishment is real, **reward and comfort in the grave are equally real**. For those with good deeds:
@@ -697,6 +715,179 @@ Recite before every Islamic lesson:
 | 15 | Transmigration of souls (tanasukh/reincarnation) is false and Kufr |
 | 16 | Grave affairs apply to all — buried or not |
 | 17 | Powers of Awliya increase after death |
+
+---
+
+---
+
+## 26. Visiting Graves — Ruling and Wisdom
+
+### The Prophet's ﷺ Permission and Its Reason
+
+Early in Islam, visiting graves was **temporarily forbidden**. Later, the Prophet ﷺ explicitly lifted this prohibition and encouraged it:
+
+> *"I had previously forbidden you from visiting graves — now visit them, for they remind you of the Ākhirah."* *(Hadith)*
+
+### Why Visiting Graves Softens the Heart
+
+The Sheikh explains that **mentioning and thinking about the grave** produces a softening (riqqa) of the heart. This softness naturally inclines a person toward:
+- Good deeds (ʿamal ṣāliḥ)
+- Turning away from sins
+- Remembrance of Allah
+
+This is why Sayyiduna Uthman ibn ʿAffan (رضي الله عنه) wept more at mention of the grave than at mention of Hellfire — because the grave is **the first immediate reality after death**, the gateway through which every soul must pass before reaching Judgment or Paradise.
+
+### Benefit for the Living and the Deceased
+
+Visiting graves has a **dual benefit**:
+- For the **visitor**: reminder of death, Ākhirah, and accountability
+- For the **deceased**: the soul feels companionship (uns), recognizes the visitor, and responds to their greeting
+
+This is not superstition — it is established by multiple authentic narrations cited throughout this lecture.
+
+---
+
+## 27. The Grave as a Hidden Dimension
+
+### Why We Cannot See What Happens Inside
+
+The Sheikh makes an important point: even if someone were to **dig open a grave** (which is impermissible without a valid legal reason), they would see **nothing of what is actually occurring**. The grave appears as a simple, unchanged space.
+
+This is because all these affairs — the punishment, the reward, the compression, the questioning, the expansion — belong to the realm of **Ghayb (the Unseen)**. They operate in a **dimension beyond our perception**.
+
+> *"If these things were made visible, human beings would be unable to continue their normal lives. No one would dare sin if they could see the punishment happening before their eyes. The concealment is a divine wisdom that preserves the trial (imtiḥān) of this worldly life."*
+
+### The Paradox of a Small Physical Grave and a Vast Barzakh
+
+An apparently small physical grave — just a few feet of earth — can contain, within the Barzakh dimension:
+- A space **70 arms-lengths wide** for a righteous believer, filled with light and gardens
+- **Crushing confinement** for a sinner
+
+This apparent contradiction resolves when we understand that **Barzakh operates outside the physical dimensions of this world**, just as a person's dream-world is not limited by the size of their bed.
+
+### Why We Cannot Measure Barzakh by Worldly Logic
+
+The Sheikh explicitly states: *"These matters cannot be understood through reason (ʿaql) alone. They are known only through Quran, Hadith, and the statements of the scholars."* We accept them with faith (Iman) rather than trying to rationalize them through worldly analogies.
+
+---
+
+## 28. The Role of Sayyiduna Izra'il and the Miraj Ladder — Expanded
+
+### Sayyiduna Izra'il (عليه السلام) — The Angel of Death
+
+When a person's appointed time (ajal) arrives, **Sayyiduna Izra'il (عليه السلام)** — the Angel of Death — comes to extract the soul. His arrival is linked directly to the completion of the lifespan as recorded in the divine decree.
+
+The manner of soul extraction differs:
+- For the **righteous**: the soul is drawn out gently, like pulling a thread from soft silk
+- For the **sinful and disbelievers**: the soul is ripped out with great severity
+
+### The Miraculous Ladder (Al-Sullam)
+
+Scholars mention that at the moment of death, **a magnificent ladder (sullam)** is stretched between the earth and the heavens. This is the same ladder used by the Prophet ﷺ during the Miʿrāj (Night Ascension) from Masjid al-Aqsa to the heavens.
+
+**Description from Hadith:**
+- It is the **most beautiful object ever created** in the entire universe — nothing in this world has been made to equal its beauty
+- As a dying person's eyes fix upward with a transfixed gaze in their final moments, scholars explain this is because **they are looking at the ladder**
+
+**Reaction of the Believer:**
+- The believing soul **recognizes the ladder** as its path to its Lord
+- It feels longing and eagerness to ascend
+- This is why righteous souls call out: *"Take me forward quickly!"*
+
+**Reaction of the Disbeliever:**
+- The disbelieving soul sees the ladder but **knows it is not meant for them**
+- Despair and anguish overcome them
+- This is why sinful souls call out: *"Woe to you! Where are you taking me?!"*
+
+---
+
+## 29. Ghaus-e-Pak's Mureed and Dying Without Tawbah
+
+### The Question of Spiritual Connections and Death
+
+The Sheikh addresses a commonly circulated belief: *"Whoever becomes a mureed (disciple) of Ghaus-e-Pak (Sayyid ʿAbd al-Qadir al-Jilani رحمه الله) will not die without making Tawbah (repentance)."*
+
+### The Sheikh's Answer
+
+This is an example of one of **many glad tidings (bishārat)** given in various narrations and from various spiritual masters. The Sheikh's ruling applies uniformly to all such glad tidings:
+
+1. **We believe in and affirm** these glad tidings — they are based on established narrations and the words of trustworthy scholars
+2. **However, they increase hope — they do not create certainty** about any specific individual's outcome
+3. **The foundational condition for all such glad tidings is preserved Iman**: if a person dies without faith, no glad tiding applies to them
+4. **We cannot know** whether any given person's Iman was intact at the moment of death — that is known only to Allah
+
+> *"All these glad tidings increase our hope (ummeed). They do not give us a guarantee (yaqeen). After receiving them, a person should still fear Allah and not become negligent."*
+
+The Sheikh's conclusion: a person should:
+- **Hope** for Allah's mercy through such connections and practices
+- **Continue to fear** Allah and work on their Iman
+- **Never become complacent** thinking they are automatically protected
+
+---
+
+## 30. The Prophethood of All Anbiya Remaining — Key Principle
+
+### Core Principle
+
+**The prophethood of a Prophet can never be taken away (salbh) — not by death, not by time, not by their becoming part of another Prophet's ummah.**
+
+Whoever believes or states that a Prophet's prophethood has been stripped or cancelled becomes a disbeliever (kāfir), because this contradicts the established creed.
+
+### All Prophets Are in One Sense Followers of Muhammad ﷺ
+
+The Prophet Muhammad ﷺ is described as *Nabī al-Anbiyāʾ* — **the Prophet of all Prophets**. All previous Prophets took the covenant (mīthāq) to believe in and support him if they were alive in his era.
+
+This means every Prophet, in a sense, belongs to the ummah of Muhammad ﷺ — **without this diminishing their own prophethood in any way**.
+
+### The Example of Harun ﷺ
+
+Sayyiduna Harun (عليه السلام) was initially part of the ummah of Musa (عليه السلام) — then Allah bestowed prophethood upon him separately. This shows that **being an ummati and being a Nabi are not mutually exclusive**.
+
+### The Case of Isa ﷺ
+
+When Sayyiduna Isa (عليه السلام) descends near the end of time:
+- He will be a **Prophet** (his prophethood fully intact)
+- He will also be an **ummati of Muhammad ﷺ**
+- He will follow **the Shariah of Muhammad ﷺ** exclusively — not his own previous shariah
+- This is a **special distinction and honor** Allah granted to Isa ﷺ, in response to his longing to be of this blessed ummah
+
+> *"This honor was given to Isa ﷺ because the Prophets, upon hearing the virtues (fadā'il) of the Ummah of Muhammad ﷺ, used to wish: 'If only we could be of this ummah.' Allah accepted this wish of Isa ﷺ and designated him as one of this ummah."*
+
+### The Sealed Door of Prophethood
+
+The era of prophethood for **new Prophets** is permanently closed after Muhammad ﷺ. No new person can receive prophethood. However:
+- **Existing Prophets** retain their prophethood forever
+- Prophets who are alive (the four mentioned) continue in their status as Prophets
+- The current era is **the era of Muhammad ﷺ**, and all living are under his shariah
+
+---
+
+## Summary of Core Beliefs (ʿAqidah)
+
+| # | Belief |
+|---|--------|
+| 1 | Barzakh is the realm between death and Resurrection — real and obligatory to believe |
+| 2 | Every person's appointed time of death is fixed — no increase or decrease |
+| 3 | Death = separation of soul from body; the soul **never dies** |
+| 4 | The soul maintains connection with the body after death |
+| 5 | Souls reside in different stations according to their deeds |
+| 6 | The deceased is aware of visitors and responds to greetings |
+| 7 | Questioning by Munkar and Nakir is true (ḥaqq) |
+| 8 | ʿAdhāb al-Qabr (grave punishment) is true |
+| 9 | Reward in the grave (taʿnīm) is true |
+| 10 | Both soul AND body experience punishment and reward |
+| 11 | Compression of the grave is true — applies to all |
+| 12 | Earth does not consume the bodies of Prophets, Awliya, Martyrs, scholars |
+| 13 | All Prophets are alive (hayat) — denying this is deviation |
+| 14 | Four Prophets have not yet tasted death at all |
+| 15 | Transmigration of souls (tanasukh/reincarnation) is false and Kufr |
+| 16 | Grave affairs apply to all — buried or not |
+| 17 | Powers of Awliya increase after death |
+| 18 | Prophethood of a Prophet can never be stripped — denying this is Kufr |
+| 19 | Visiting graves is recommended — it softens the heart and reminds of the Ākhirah |
+| 20 | Glad tidings (bishārat) increase hope but require preserved Iman to apply |
+| 21 | Barzakh operates beyond physical dimensions — cannot be measured by worldly logic |
+| 22 | The Miraj ladder is the most beautiful creation — seen by the dying soul |
 
 ---
 

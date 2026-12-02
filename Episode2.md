@@ -6,6 +6,7 @@
 
 ## Table of Contents
 
+### Part 1 — Lecture Notes
 1. [Introduction & Series Overview](#1-introduction--series-overview)
 2. [Foundations of Faith (Iman)](#2-foundations-of-faith-iman)
 3. [Thinking About Allah's Creation vs. Allah's Essence](#3-thinking-about-allahs-creation-vs-allahs-essence)
@@ -32,6 +33,31 @@
    - 8.2 [New Letters — Makhraj and Proper Pronunciation](#82-new-letters--makhraj-and-proper-pronunciation)
 9. [Supplications (Duas) Mentioned in the Lecture](#9-supplications-duas-mentioned-in-the-lecture)
 10. [Key Books & References Mentioned](#10-key-books--references-mentioned)
+
+### Part 2 — Deeper Elaborations, Connections & Study Guide
+11. [Complete Summary of Aqaid About Allah ﷻ](#11-complete-summary-of-aqaid-about-allah-ﷻ)
+    - 11.1 [What We MUST Believe — 28 Wajib Aqaid](#111-what-we-must-believe-wajib-aqaid)
+    - 11.2 [The Three Regions of Shirk — Detailed Breakdown](#112-the-three-regions-of-shirk--detailed-breakdown)
+    - 11.3 [The Correct Understanding of Wasilah (Means / Intermediaries)](#113-the-correct-understanding-of-wasilah-means--intermediaries)
+12. [The Purpose of Creation — Allah's Wisdom](#12-the-purpose-of-creation--allahs-wisdom)
+13. [Angels — Their Nature and Specific Roles](#13-angels--their-nature-and-specific-roles)
+14. [The Reality of Hardship — Dunya as a Test](#14-the-reality-of-hardship--dunya-as-a-test)
+15. [Tajweed Principles — Deeper Notes on Makhaarij](#15-tajweed-principles--deeper-notes-on-makhaarij)
+    - 15.1 [The Five Regions of Articulation](#151-the-five-regions-of-articulation-makhaarij)
+    - 15.2 [Throat Letters — Sub-regions](#152-throat-letters--sub-regions)
+    - 15.3 [The Seven Heavy Letters (Huroof-e-Musta'lia)](#153-the-seven-heavy-letters-huroof-e-mustalia--tafkheem)
+    - 15.4 [Pairs of Similar-Makhraj Letters — Avoid Confusion](#154-pairs-of-similar-makhraj-letters--avoid-confusion)
+    - 15.5 [The Unique Letter — Daad (ض)](#155-the-unique-letter--daad-ض)
+    - 15.6 [Letters That Share a Makhraj — Grouped Reference](#156-letters-that-share-a-makhraj--grouped-reference)
+    - 15.7 [Corrections of Common Mispronunciations in Prayer](#157-corrections-of-common-mispronunciations-in-prayer)
+    - 15.8 [The Importance of Correct Recitation for Salah](#158-the-importance-of-correct-recitation-for-salah)
+16. [Scholarly Figures Mentioned — Brief Profiles](#16-scholarly-figures-mentioned--brief-profiles)
+17. [Connecting Themes — The Big Picture](#17-connecting-themes--the-big-picture)
+18. [Revision — Questions and Answers](#18-revision--questions-and-answers)
+    - 18A [Section A — Aqaid (Beliefs)](#section-a--aqaid-beliefs)
+    - 18B [Section B — Makhaarij (Tajweed)](#section-b--makhaarij-tajweed)
+19. [Daily Practice Schedule — Recommended Routine](#19-daily-practice-schedule--recommended-routine)
+20. [Glossary of Key Terms](#20-glossary-of-key-terms)
 
 ---
 
@@ -1092,6 +1118,626 @@ Recited at the beginning of the lesson:
 | **Waswasay Aur Unka Ilaaj** (Waswasah and Their Treatment) | Ameer-e-Ahle Sunnat | Treatment of intrusive thoughts and whispers of Shaytan |
 | **Ma Yakfuru bi La Yash'ur** | Allama Qasim ibn Qutlubugha رحمه الله | Acts that constitute Kufr without the person realizing |
 | **Various works by Imam al-Ghazali رحمه الله** | Imam Abu Hamid al-Ghazali | Proofs of Allah's existence; Aqaid |
+
+---
+
+> *"May Allah ﷻ accept our efforts, bless us with correct beliefs (Sahih Aqaid), grant us proper Quranic recitation, and keep us firm on the path of Ahle Sunnat. Ameen, Bi-Jaahi Nabiyyil Ameen ﷺ"*
+
+---
+
+---
+
+# PART 2 — Deeper Elaborations, Connections & Study Guide
+
+---
+
+## 11. Complete Summary of Aqaid About Allah ﷻ
+
+This section consolidates every belief about Allah ﷻ discussed across the lecture into one clear, structured reference.
+
+### 11.1 What We MUST Believe (Wajib Aqaid)
+
+| # | Belief | Arabic Term | Evidence |
+|---|---|---|---|
+| 1 | Allah exists | Wujood-e-Baari | Imam Abu Hanifa's boat argument; Quranic creation proofs |
+| 2 | Allah is One — no partner | Wahdaniyat / Tawheed | Surah Al-Ikhlas; La ilaha illallah |
+| 3 | Allah always existed — no beginning | Qidam | Theological definition of Qadeem |
+| 4 | Allah will always exist — no end | Baqa | Surah Ar-Rahman: "wa yabqa wajhu Rabbik" |
+| 5 | Allah is unlike anything in creation | Mukhalafatu lil-Hawadith | Surah Ash-Shura: "Laysa ka mithlihi shay'un" |
+| 6 | Allah exists by His own necessity | Qiyam bi-Nafsihi | Definition of Waajib-ul-Wujood |
+| 7 | Allah is One in His essence | Wahdaniyat fiz-Zaat | No dual/multiple divine beings |
+| 8 | Allah is One in His attributes | Wahdaniyat fis-Sifaat | No one shares His attributes independently |
+| 9 | Allah is One in His actions | Wahdaniyat fil-Af'aal | No one co-creates or co-governs independently |
+| 10 | Allah hears | As-Samee' | Surah Al-Isra: "Innahu Huwas-Samee'ul-Baseer" |
+| 11 | Allah sees | Al-Baseer | Same ayah |
+| 12 | Allah speaks / has Kalaam | Al-Mutakallim | The Quran is Allah's speech |
+| 13 | Allah has perfect knowledge | Al-'Aleem | "Wa Huwa bi kulli shay'in 'Aleem" |
+| 14 | Allah has perfect power | Al-Qadeer | "Innallaha 'ala kulli shay'in Qadeer" |
+| 15 | Allah has will/intent | Al-Mureed | Everything happens by His will |
+| 16 | Allah is free from direction | Tanzih 'anil-Jiha | No above/below/right/left for Him |
+| 17 | Allah is free from place | Tanzih 'anil-Makaan | He predates all space |
+| 18 | Allah is free from shape/form | Tanzih 'anish-Shakl | "Laysa ka mithlihi shay'un" |
+| 19 | Allah is free from forgetfulness | Tanzih 'anin-Nisyan | Surah Ta-Ha 20:52 |
+| 20 | Allah is free from sleep | Tanzih 'anin-Nawm | Ayat-ul-Kursi: "La ta'khuzuhu sinatun wa la nawm" |
+| 21 | Allah is free from drowsiness | Tanzih 'anas-Sinah | Same ayah |
+| 22 | Allah never errs or strays | Tanzih 'anid-Dalaal | Surah Ta-Ha 20:52 |
+| 23 | Allah is not unjust | Tanzih 'aniz-Zulm | Surah An-Nisa: "Innallaha la yazlimu..." |
+| 24 | Allah is self-sufficient | Al-Ghani / As-Samad | Surah Al-Ikhlas |
+| 25 | Allah has no son | Tanzih 'anil-Walad | Surah Al-Ikhlas: "Lam yalid wa lam yoolad" |
+| 26 | Allah has no father | Tanzih 'anil-Walidayn | Same |
+| 27 | Allah has no wife | Tanzih 'anil-Zawjah | Same |
+| 28 | Allah's actions cannot be questioned | La Yus'al | Surah Al-Anbiya 21:23 |
+
+---
+
+### 11.2 The Three Regions of Shirk — Detailed Breakdown
+
+Understanding Shirk precisely is essential to protecting one's Iman. Shirk means believing something is **equal to Allah in what belongs exclusively to Allah**.
+
+#### Region 1: Shirk fiz-Zaat (Shirk in Essence)
+
+This occurs when someone believes:
+- Another being is **eternally self-existent** like Allah (i.e., also Qadeem — with no beginning)
+- Another being **does not need a creator**, like Allah
+- Another being **sustains all of existence** independently, like Allah
+
+> Example: Some ancient polytheists believed the sun or fire was itself eternal and self-sustaining. This is Shirk fiz-Zaat.
+
+#### Region 2: Shirk fis-Sifaat (Shirk in Attributes)
+
+This occurs when someone believes another possesses an attribute **in the exact same independent way** Allah possesses it:
+
+| Attribute | How Allah Has It | How Creation Has It | The Line |
+|---|---|---|---|
+| Hearing | Eternally, independently, without limitation | Given by Allah, limited, through physical means | Believing a creation hears "like Allah" (independently, without being granted it) = Shirk |
+| Seeing | Eternally, independently, without limitation | Given by Allah, limited, through physical eyes | Same line |
+| Knowledge | Complete, eternal, self-originating | Partial, acquired, granted by Allah | Believing a creation knows "like Allah" = Shirk |
+| Power | Absolute, independent | Relative, granted | Believing a creation is powerful "like Allah" = Shirk |
+
+#### Region 3: Shirk fil-Af'aal (Shirk in Actions)
+
+This occurs when someone believes:
+- Another being **created something** without Allah's power or will
+- Another being **co-created** with Allah (Allah needed help)
+- Another being **independently controls** some part of the universe without Allah's permission
+
+> Important note: Believing Allah appointed angels or Prophets or saints as **instruments** (wasilah/asbab) through His power and will is **NOT Shirk**. The issue is believing they act **independently** of Allah.
+
+---
+
+### 11.3 The Correct Understanding of Wasilah (Means / Intermediaries)
+
+A key point from the lecture that is frequently misunderstood:
+
+**Allah uses means (Asbab) — but He is not bound by them.**
+
+| Concept | Meaning |
+|---|---|
+| **Asbab** | Means/causes — the system Allah created for how things work in this world |
+| **Wasilah** | An intermediary or means through which something is channelled |
+| **Muwakkil** | One appointed to a task |
+
+**The Principle:**
+> Allah appointed angels and other beings to carry out specific tasks. This does not mean He "needs" them. He created a system of causes for wisdom (hikmat) — and He can bypass that system whenever He chooses.
+
+**Examples of Allah bypassing means:**
+- Creating Adam عليه السلام without parents
+- Creating Hawwa رضی اللہ عنہا without a mother
+- Creating Isa عليه السلام without a father
+- Keeping some awliya (saints) alive without normal food/water
+
+**The correct belief:**
+- Jibreel عليه السلام carries revelation → because Allah **appointed and empowers** him
+- Izraeel عليه السلام takes souls → because Allah **appointed and empowers** him
+- Rain comes → because Allah **appointed** an angel for it
+- In all cases, **Allah is the real Doer (Fa'il-e-Haqeeqi)**. The means are just means.
+
+---
+
+## 12. The Purpose of Creation — Allah's Wisdom
+
+The lecture touched on a profound Quranic verse about why Allah created us:
+
+### The Ayah
+
+**Surah Adh-Dhariyat (51:56):**
+> *"Wa ma khalaqtul-jinna wal-insa illa liya'budoon"*
+> "And I did not create jinn and mankind except to worship Me."
+
+### The Deeper Interpretation
+
+Many Mufassireen (Quranic commentators) explain:
+> *"Illa liya'budoon"* = *"Illa liya'rifoon"*
+> "Except that they may **know Me / recognise Me**."
+
+**Ibadah (worship) itself is a form of Ma'rifah (recognition).**
+
+The cycle:
+```
+Reflect on Creation
+        ↓
+Recognise Allah's Power, Mercy, Wisdom
+        ↓
+Develop Love and Awe of Allah
+        ↓
+Worship (Ibadah) becomes genuine and heartfelt
+        ↓
+Deeper Ma'rifah (recognition) is achieved
+        ↓
+(cycle deepens)
+```
+
+**What "knowing Allah" means in this context:**
+- Recognising His **Rahmat (mercy)** — through His countless blessings
+- Recognising His **Qudrat (power)** — through the creation of the cosmos
+- Recognising His **Hikmah (wisdom)** — through the perfect order of nature
+- It does NOT mean comprehending His essence — that is beyond any created being
+
+---
+
+## 13. Angels — Their Nature and Specific Roles
+
+The lecture mentioned several angels and their duties. Here is a complete summary:
+
+### What the Quran Says About Angels
+
+**Surah An-Nazi'at (79:5):**
+> *"Fal-mudabbirat amra"*
+> "By those who arrange the affairs (of the world)." — referring to angels
+
+### Key Angels and Their Duties
+
+| Angel | Arabic Name | Primary Duty | Notes |
+|---|---|---|---|
+| **Jibreel** عليه السلام | جبرائیل (Gabriel) | Carrying divine revelation (Wahy) to Prophets | Also called Ruh-ul-Ameen (The Trustworthy Spirit) |
+| **Mikaeel** عليه السلام | میکائیل (Michael) | Distribution of provision (Rizq); rainfall | Mentioned alongside Jibreel in Surah Al-Baqarah |
+| **Israfeel** عليه السلام | اسرافیل | Blowing the Trumpet (Sur) on the Day of Judgement | Two blows: one to end the world, one to resurrect |
+| **Izraeel** عليه السلام | عزرائیل — Malak-ul-Mawt | Taking the souls of the dying | Also called Angel of Death (Malak-ul-Mawt) |
+
+### The Key Point About Angels and Allah's Independence
+
+> **Allah ﷻ is NOT dependent on any angel.**
+
+He appointed them out of wisdom (hikmat) — to establish a system (nizam) for the universe. But He can and does act without means when He wills:
+- He revealed to some Prophets directly (without Jibreel)
+- He created some people without the normal means of birth
+
+---
+
+## 14. The Reality of Hardship — Dunya as a Test
+
+The lecture addressed why hardship and suffering exist if Allah is all-merciful and all-powerful. Here is the complete reasoning:
+
+### Four Core Points
+
+**1. The Dunya is a Test (Imtihaan)**
+Allah did not create the world as a permanent abode of reward. It is a temporary examination hall.
+
+**2. Hardship Can Be a Mercy in Disguise**
+- A hadith states: When a believer returns to Allah on the Day of Judgement and sees the reward for their worldly suffering, they will wish they had suffered **even more** in Dunya
+- Another hadith: If someone's body had been cut with scissors in Dunya and they received the reward for patience — they would see it as a great bargain
+
+**3. The Poor Enter Jannah First**
+According to a narration, the righteous poor (fuqara) will enter Jannah **500 years before** the wealthy.
+
+> **Reflect:** No human has ever lived 500 years. Yet the poor person will be **enjoying Jannah's infinite bounties for 500 years** before the wealthy person even enters. Was worldly poverty truly a loss?
+
+**4. Allah Tests in Both Directions**
+- Giving abundant blessings → a test of gratitude
+- Withholding blessings → a test of patience
+- Both are forms of Allah's wisdom — neither is injustice
+
+### The Conclusion
+> Any form of suffering in this world, when met with patience (Sabr), becomes the **key to unimaginable eternal reward**. The scale of Akhirah infinitely outweighs the scale of Dunya.
+
+---
+
+## 15. Tajweed Principles — Deeper Notes on Makhaarij
+
+### 15.1 The Five Regions of Articulation (Makhaarij)
+
+Arabic letters are produced from five broad regions of the mouth and throat:
+
+| Region | Arabic Name | Letters Produced |
+|---|---|---|
+| **1. Throat (Halq)** | الحلق | ء، هـ، ع، ح، غ، خ |
+| **2. Tongue (Lisaan)** | اللسان | ق، ك، ج، ش، ي، ض، ل، ن، ر، ط، د، ت، ص، ز، س، ظ، ذ، ث |
+| **3. Lips (Shafataan)** | الشفتان | ب، م، و، ف |
+| **4. Nasal Cavity (Khayshoom)** | الخيشوم | Ghunnah (nasalisation in Noon and Meem) |
+| **5. Oral Cavity (Jawf)** | الجوف | Long vowels: ا، و، ي (Huroof-e-Madd) |
+
+---
+
+### 15.2 Throat Letters — Sub-regions
+
+The throat has **three sub-regions**:
+
+| Sub-region | Letters | Description |
+|---|---|---|
+| **Deepest (aqsal halq)** | ء (Hamza), هـ (Ha) | Closest to the chest/lungs |
+| **Middle (wasatul halq)** | ع (Ain), ح (Haa) | Middle of the throat |
+| **Uppermost (adnal halq)** | غ (Ghain), خ (Kha) | Closest to the mouth |
+
+---
+
+### 15.3 The Seven Heavy Letters (Huroof-e-Musta'lia / Tafkheem)
+
+There are **7 letters** that are always pronounced **heavy (pur/tafkheem)**:
+
+> **Memory aid:** خُصَّ ضَغْطٍ قِظْ
+> (**Kha – Saad – Daad – Ghain – Taa – Qaaf – Zaa**)
+
+| Letter | Name | Makhraj |
+|---|---|---|
+| خ | Kha | Upper throat |
+| ص | Saad | Tip of tongue + inner edge of teeth |
+| ض | Daad | Side of tongue + upper molars |
+| غ | Ghain | Upper throat |
+| ط | Taa | Tip of tongue + base of upper teeth |
+| ق | Qaaf | Root of tongue + soft palate |
+| ظ | Zaa | Tip of tongue + inner edge of upper teeth |
+
+**How to make a letter heavy (Tafkheem):**
+> Raise the **root/back of the tongue** toward the palate. This fills the mouth with sound and produces the heavy (pur) quality.
+
+**All other letters are light (Tarqeeq)** — pronounced without raising the back of the tongue.
+
+---
+
+### 15.4 Pairs of Similar-Makhraj Letters — Avoid Confusion
+
+The following pairs share the same or very similar articulation points. Students often confuse them:
+
+| Pair | Light Letter | Heavy Letter | Key Difference |
+|---|---|---|---|
+| ت / ط | Ta (light) | Taa (heavy) | Same makhraj; Ta is bariq, Taa is pur |
+| ذ / ظ | Zal (light) | Zaa (heavy) | Same makhraj; Zal is bariq, Zaa is pur |
+| ز / ص | Zay (light) | Saad (heavy) | Same makhraj; Zay is bariq, Saad is pur |
+| ك / ق | Kaaf (hard palate) | Qaaf (soft palate) | Same root-of-tongue; different palate region |
+| ح / هـ | Haa (middle throat) | Ha (deep throat) | Different sub-regions of throat |
+| ع / ء | Ain (middle throat) | Hamza (deep throat) | Different sub-regions of throat |
+
+---
+
+### 15.5 The Unique Letter — Daad (ض)
+
+**Daad deserves special attention.** It is described in the lecture as:
+
+> *"The only letter in the world pronounced from the side (karwat) of the tongue."*
+
+This makes Arabic — and by extension the Quran — uniquely demanding in terms of articulation.
+
+**Step-by-step guide to pronouncing Daad:**
+
+```
+Step 1: Open your mouth naturally.
+Step 2: Identify the left or right side of your tongue
+        (the edge that runs along the back teeth/molars).
+Step 3: Press that side of the tongue against the
+        upper back molars (daadh).
+Step 4: Produce the sound from that point of contact.
+Step 5: The letter should be HEAVY (pur) —
+        raise the back of the tongue toward the palate.
+Step 6: Practice slowly: ضَ — ضَ — ضَ
+```
+
+**Why it is so hard:**
+- No other language uses the side of the tongue as a primary articulation point
+- The tongue's natural position is flat, not sideways
+- It requires deliberate muscular re-training
+
+**The Sheikh's encouragement:**
+> *"You will stumble, fall, and get back up — that is how you reach any destination. Practise every day — 12 times, 26 times, 52 times. InshaAllah it will gradually improve. Don't expect perfection in one session."*
+
+---
+
+### 15.6 Letters That Share a Makhraj — Grouped Reference
+
+**Group 1 — Tip of Tongue + Base of Upper Teeth:**
+> ت (Ta), د (Dal), ط (Taa)
+> *Lightest to heaviest: Ta → Dal → Taa*
+
+**Group 2 — Tip of Tongue + Inner Edge of Upper Teeth:**
+> ث (Sa/Thaa), ذ (Zal/Dhal), ظ (Zaa)
+> *Lightest to heaviest: Thaa/Zal → Zaa*
+
+**Group 3 — Tip of Tongue + Inner Edge of Both Rows of Teeth (whistle-zone):**
+> ز (Zay), س (Seen), ص (Saad)
+> *Lightest to heaviest: Zay/Seen → Saad*
+
+**Group 4 — Middle of Tongue + Middle of Palate:**
+> ج (Jeem), ش (Sheen), ي (Ya)
+
+**Group 5 — Root of Tongue + Palate:**
+> ك (Kaaf) — hard palate | ق (Qaaf) — soft palate
+
+**Group 6 — Throat (deepest):**
+> هـ (Ha), ء (Hamza)
+
+**Group 7 — Throat (middle):**
+> ع (Ain), ح (Haa)
+
+**Group 8 — Throat (uppermost):**
+> غ (Ghain), خ (Kha)
+
+**Group 9 — Both Lips:**
+> ب (Ba), م (Meem) — lips close fully
+> و (Waaw) — lips round without closing fully
+> ف (Fa) — upper teeth + inner lower lip only
+
+---
+
+### 15.7 Corrections of Common Mispronunciations in Prayer
+
+The lecture specifically pointed out mispronunciations that commonly occur in Salah. These are critical to correct:
+
+| Word/Phrase | Common Error | Correct Pronunciation | Letter Being Mispronounced |
+|---|---|---|---|
+| **اللهُ أَكْبَرُ** (Allahu Akbar) | "Allah hu Akbar" or light Ra | "Allahu Akbar" with heavy Ra | ر (Ra) must be heavy |
+| **أَسْتَغْفِرُ اللّٰه** (Astaghfirullah) | "Astakirullah" or "Astadrullah" | "Astaghfiru**ll**aah" — clear Ghain + heavy Ra | غ (Ghain) swallowed; ر (Ra) light |
+| **ضـ** in words like الضَّالِّين | Said as "د" (Dal) or "ز" (Zay) | Full side-of-tongue Daad | ض pronounced from wrong point |
+| **ظـ** in words like وَلَا الظَّالِمِينَ | Said as "ز" or "ذ" | Heavy Zaa from inner edge of upper teeth | ظ confused with ز or ذ |
+| **ط** in words like الطَّيِّبَات | Said as "ت" with nasal "twa" | Heavy Taa — same as Ta but pur | ط confused with ت |
+| **ص** in الصِّرَاطَ | Said as "س" (Seen) | Heavy Saad | ص confused with س |
+
+---
+
+### 15.8 The Importance of Correct Recitation for Salah
+
+**Why Makhaarij matter beyond academic study:**
+
+Incorrect pronunciation of letters can **change the meaning** of Quranic words entirely. Some examples:
+
+| Incorrect | Correct | Meaning Change |
+|---|---|---|
+| Saying ق as ك | ق vs ك | Different words entirely |
+| Saying ض as ظ or vice versa | ض vs ظ | Different meanings in many Quranic words |
+| Saying ط as ت | ط vs ت | Different words, different meanings |
+| Saying ح as هـ | ح vs هـ | Different words entirely |
+
+> This is why scholars throughout Islamic history placed immense importance on learning Tajweed — not as an academic exercise, but as a religious obligation for the validity and correctness of one's Salah and Quranic recitation.
+
+---
+
+## 16. Scholarly Figures Mentioned — Brief Profiles
+
+### Ameer-e-Ahle Sunnat — Allama Maulana Abu Bilal Muhammad Ilyas Attar Qadri دامت برکاتہم العالیہ
+
+- Founder of **Dawat-e-Islami** — a global Islamic educational and spiritual movement
+- Author of hundreds of books and pamphlets on Islamic law, beliefs, ethics, and spirituality
+- Key works mentioned in this lecture:
+  - *Kufriya Kalimat ke Bare Mein Sawal Jawab*
+  - *Waswasay Aur Unka Ilaaj*
+- Known for making Islamic knowledge accessible to the common Muslim in simple Urdu/Hindi
+
+### Imam A'zam Abu Hanifa رضی اللہ عنہ (d. 150 AH / 767 CE)
+
+- Full name: **Nu'man ibn Thabit**
+- Founder of the **Hanafi school of Islamic jurisprudence** — the most widely followed Madhab in the world
+- Renowned for his sharp intellect and ability to refute false beliefs with logical arguments
+- The boat-and-river story in this lecture demonstrates his method of using analogy (qiyas) to prove Allah's existence
+
+### Imam Abu Hamid al-Ghazali رحمه الله (450–505 AH / 1058–1111 CE)
+
+- Known as **Hujjat-ul-Islam** (The Proof of Islam)
+- Wrote extensively on Aqaid (beliefs), Tasawwuf (spirituality), and Fiqh (law)
+- Key works include *Ihya 'Ulum-ud-Deen* (Revival of the Religious Sciences) — a monumental multi-volume work
+- His writings on proving Allah's existence through rational arguments are referenced by scholars to this day
+
+### Allama Qasim ibn Qutlubugha رحمه الله (802–879 AH)
+
+- Classical Hanafi scholar
+- Author of *Ma Yakfuru bi La Yash'ur* — a work cataloguing acts and statements that constitute Kufr without the person realising
+- His analysis of how Shaytan gradually strips Iman is cited in this lecture
+
+---
+
+## 17. Connecting Themes — The Big Picture
+
+### Theme 1: The Relationship Between Contemplation and Belief
+
+The lecture opens and closes around one central teaching:
+
+> **"Tafakkaru fil khalq — Reflect on the creation."**
+
+This is not just advice — it is a prescription:
+- Reflecting on creation → builds **certainty (Yaqeen)** in Allah
+- Certainty in Allah → produces **genuine worship**
+- Genuine worship → fulfils the **purpose of creation**
+
+Without this reflection, Iman remains theoretical. With it, Iman becomes living and experiential.
+
+### Theme 2: The Balance Between Fear and Hope
+
+The lecture implicitly teaches:
+- **Fear (Khawf):** Allah is infinitely powerful, nothing is hidden from Him, Kufri words have consequences
+- **Hope (Raja):** Allah is Arham-ur-Rahimeen, Tawbah is always open, waswasah are forgiven, the poor will enter Jannah early
+
+Both are essential. Neither alone is healthy:
+- Pure fear without hope → despair
+- Pure hope without fear → negligence
+
+### Theme 3: The Protection of Iman Through Knowledge
+
+The entire lecture is ultimately about **protecting Iman**:
+- By knowing what constitutes Kufr → we avoid it
+- By knowing the correct Aqaid → we cannot accidentally deviate
+- By knowing the treatment for waswasah → we don't spiral into doubt
+- By learning correct Makhaarij → our Salah and recitation are valid
+
+> *"The best of you are those who learn the Quran and teach it."* (Hadith)
+
+---
+
+## 18. Revision — Questions and Answers
+
+Use these questions to test your understanding of this lecture:
+
+### Section A — Aqaid (Beliefs)
+
+**Q1.** What does *"Laysa ka mithlihi shay'un"* mean, and why is it the foundation of all Aqaid about Allah?
+
+> **A:** It means "There is nothing like Allah." It is the foundation because it establishes that Allah is completely beyond all comparison — this single principle rules out every incorrect belief about Allah's nature, form, place, attributes, etc.
+
+---
+
+**Q2.** What is the difference between *Qadeem* and *Haadis*?
+
+> **A:** *Qadeem* = eternally existing, with no beginning — applies only to Allah. *Haadis* = that which came into existence after not existing — applies to all of creation, visible and invisible.
+
+---
+
+**Q3.** Why is it Kufr to say "Allah hota to gharibon ka saath deta"?
+
+> **A:** Because it implies that Allah does not exist. Denying Allah's existence is the most fundamental act of Kufr.
+
+---
+
+**Q4.** What are the three types of Shirk?
+
+> **A:** (1) Shirk fiz-Zaat — believing another is self-existent like Allah. (2) Shirk fis-Sifaat — believing another has attributes independently like Allah. (3) Shirk fil-Af'aal — believing another creates or governs independently like Allah.
+
+---
+
+**Q5.** Why is saying "Allah is everywhere" (herjagah maujood hai) problematic?
+
+> **A:** Because Allah is free from all place and location (makaan). The word "everywhere" implies He occupies space — which is impossible. The correct expression is: "Allah's knowledge and power are everywhere."
+
+---
+
+**Q6.** Why does Allah address the Prophet ﷺ in the Quran with *"Qul"* (Say) even though He could have communicated directly? Does this make Allah dependent on the Prophet ﷺ?
+
+> **A:** No. Allah is not dependent. He created a system (asbab) where Prophets convey the message to people. This is Allah's wisdom — He uses means without needing them. He revealed directly to some Prophets too.
+
+---
+
+**Q7.** What is the ruling on someone who says "Maybe Allah forgot to include something in my fate"?
+
+> **A:** This is Kufr. It attributes forgetfulness to Allah, which is explicitly negated in Surah Ta-Ha 20:52: "My Lord neither errs nor forgets." Such a person must make Tawbah, renew their Iman (Tajdeed-e-Iman), and if married, renew their Nikah (Tajdeed-e-Nikaah).
+
+---
+
+**Q8.** Is it permissible to call a wali (saint) "Mushkil Kusha" (Problem-solver)?
+
+> **A:** The permissibility depends on the *belief* held, not merely the word used. If the person believes the wali solves problems **through Allah's given power** — permissible. If they believe the wali acts **independently** like Allah — Shirk. Names and words alone do not constitute Shirk; it is the underlying belief that matters.
+
+---
+
+**Q9.** Why is "Tu" used to address Allah rather than "Aap"?
+
+> **A:** "Tu" is singular and exclusively refers to one specific being, perfectly expressing Allah's absolute Oneness (Wahdaniyat). "Aap" can imply plurality or multiple addressees. Using a word that expresses pure singularity is more appropriate for Allah's perfect Oneness.
+
+---
+
+**Q10.** A person in distress says: "How can I believe Allah listens?" — what is the ruling?
+
+> **A:** This is Kufr. It amounts to rejecting the Quranic statement "Innahu Huwas-Samee'ul-Baseer" (Surah Al-Isra). Calling Allah's own statement a lie is disbelief. The person must make Tawbah immediately.
+
+---
+
+### Section B — Makhaarij (Tajweed)
+
+**Q11.** From which part of the mouth is the letter Daad (ض) produced? Why is it unique?
+
+> **A:** From the **side (karwat) of the tongue** against the upper back molars. It is unique because it is the only letter in the world produced from the side of the tongue — no other language has this articulation point.
+
+---
+
+**Q12.** Name the 7 heavy letters (Huroof-e-Musta'lia).
+
+> **A:** خ ص ض غ ط ق ظ — remembered by the phrase *"Khuss Daghtun Qiz"* (خُصَّ ضَغْطٍ قِظْ)
+
+---
+
+**Q13.** What is the difference between Qaaf (ق) and Kaaf (ك)?
+
+> **A:** Both are produced from the root of the tongue, but: **Qaaf** uses the **soft palate** (back of the roof of mouth) and is **heavy**. **Kaaf** uses the **hard palate** (front part of the roof of mouth) and is **light**.
+
+---
+
+**Q14.** How do you make a letter heavy (pur)?
+
+> **A:** Raise the **root/back of the tongue** toward the palate. This fills the mouth cavity with resonance and produces the heavy quality.
+
+---
+
+**Q15.** What is wrong with saying *"Astakirullah"* instead of *"Astaghfirullah"*?
+
+> **A:** The Ghain (غ) is being swallowed or replaced with a "k"-like sound. Ghain is a letter of its own, produced from the upper throat. It must be clearly articulated. The Ra (ر) must also be properly heavy.
+
+---
+
+## 19. Daily Practice Schedule — Recommended Routine
+
+Based on the guidance in this lecture, here is a suggested daily routine:
+
+### Morning
+- [ ] Read **A'udhu Billah + Bismillah** before any Quranic recitation
+- [ ] Recite **Durood Ibrahim** at least once
+- [ ] Practice **Makhaarij** — spend 10–15 minutes on difficult letters (especially ض، ط، ظ، ص، ع)
+- [ ] Read **Madani Qa'idah** — revise previous letters before learning new ones
+
+### During the Day
+- [ ] When reciting Surah Al-Fatihah in Salah — pay attention to: **الضَّالِّين** (Daad), **الصِّرَاطَ** (Saad), **أَنْعَمْتَ** (Ain)
+- [ ] Say **Astaghfirullah** correctly (clear Ghain, heavy Ra)
+- [ ] Say **Allahu Akbar** in Salah correctly (heavy Ra in Akbar)
+
+### Evening / Night
+- [ ] Read **Waswasay Aur Unka Ilaaj** (even a few pages) if suffering from intrusive thoughts
+- [ ] Before sleeping — read **Salat-ut-Tawbah** then recite:
+  > *"O Allah, if I have committed any Kufr knowingly or unknowingly, I make Tawbah. La ilaha illallah Muhammadur Rasulullah."*
+- [ ] Renew Iman by reciting the **Kalimah** at least once
+- [ ] Read **Ayat-ul-Kursi** before sleeping (Sunnah)
+
+### Weekly
+- [ ] Review the **complete Makhaarij table** once
+- [ ] Test yourself on the **Aqaid summary** (Section 11.1)
+- [ ] Read from **Bahar-e-Shariat Part 1** or **Kufriya Kalimat ke Bare Mein Sawal Jawab**
+
+---
+
+## 20. Glossary of Key Terms
+
+| Term | Arabic | Meaning |
+|---|---|---|
+| Aqeedah (pl. Aqaid) | عقیدہ | Belief; article of faith |
+| Farz | فرض | Obligatory |
+| Zarooriyaat-e-Deen | ضروریات دین | Necessary/essential matters of religion |
+| Zarooriyaat-e-Mazhab | ضروریات مذہب | Necessary matters within a school of thought |
+| Kufr | کفر | Disbelief; rejection of a fundamental of Islam |
+| Shirk | شرک | Associating partners with Allah |
+| Tawheed | توحید | Monotheism; belief in Allah's Oneness |
+| Wahdaniyat | وحدانیت | Oneness; singularity |
+| Qadeem | قدیم | Eternally pre-existing (no beginning) |
+| Haadis | حادث | Created; having a beginning |
+| Waajib-ul-Wujood | واجب الوجود | Necessarily existing — by His own nature |
+| Dahriyya | دهریہ | Atheist/materialist — one who denies Allah |
+| Tankeel | تنکیل | Refutation; counter-argument |
+| Waswasah | وسواسہ | Intrusive/whispering thoughts from Shaytan |
+| Tawbah | توبہ | Repentance |
+| Tajdeed-e-Iman | تجدید ایمان | Renewal of faith |
+| Tajdeed-e-Nikaah | تجدید نکاح | Renewal of marriage contract |
+| Makhraj (pl. Makhaarij) | مخرج | Point of articulation for a letter |
+| Tafkheem | تفخیم | Heaviness/fullness in letter pronunciation |
+| Tarqeeq | ترقیق | Lightness in letter pronunciation |
+| Huroof-e-Musta'lia | حروف مستعلیہ | The 7 heavy letters |
+| Madd | مد | Elongation of a vowel |
+| Ghunnah | غنہ | Nasalisation (through the nasal cavity) |
+| Asbab | اسباب | Means; causes; intermediaries |
+| Wasilah | وسیلہ | A means or intermediary |
+| Hikmat | حکمت | Divine wisdom |
+| Ma'rifah | معرفت | Spiritual recognition/knowledge of Allah |
+| Ibadah | عبادت | Worship |
+| Tanzih | تنزیہ | Declaring Allah free from imperfections |
+| Jiha | جہت | Direction |
+| Makaan | مکان | Place; location |
+| Ghani | غنی | Self-sufficient; free from need |
+| Samad | صمد | The Besought of all; eternally self-sufficient |
+| Qudrat | قدرت | Power; capability |
+| Rahmat | رحمت | Mercy |
+| Ilm | علم | Knowledge |
+| Iradah | ارادہ | Will; intention |
+| Kalaam | کلام | Speech; the attribute of speaking |
 
 ---
 
